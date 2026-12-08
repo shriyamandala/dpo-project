@@ -1,0 +1,28 @@
+{"method": "DPO", "beta": 0.1, "gamma": null, "step": "eval_only", "reward": 0.9527270761427644, "kl": 7.094553149770945, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "SFT", "reward": 0.5459639686000628, "kl": 0.0}
+{"method": "Best-of-N", "n": 1, "reward": 0.5483798879768074, "kl": 0.0}
+{"method": "Best-of-N", "n": 2, "reward": 0.7285111507717374, "kl": 0.1931471805599453}
+{"method": "Best-of-N", "n": 4, "reward": 0.8576664620013617, "kl": 0.6362943611198906}
+{"method": "Best-of-N", "n": 8, "reward": 0.9365564013041876, "kl": 1.2044415416798357}
+{"method": "Best-of-N", "n": 16, "reward": 0.9559608772506181, "kl": 1.8350887222397811}
+{"method": "DPO", "beta": 0.05, "gamma": null, "step": 125, "reward": 0.8445371167090343, "kl": 1.913340287632309, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 0.05, "gamma": null, "step": 250, "reward": 0.9493046189418237, "kl": 6.044503598473966, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 0.05, "gamma": null, "step": 375, "reward": 0.9690987275589578, "kl": 11.728985820431262, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 1.0, "gamma": null, "step": 125, "reward": 0.7226335333657516, "kl": 0.3938798895396758, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 1.0, "gamma": null, "step": 250, "reward": 0.7791696407034578, "kl": 0.8523335416975897, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 1.0, "gamma": null, "step": 375, "reward": 0.8022661830614197, "kl": 1.039614328299649, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 5.0, "gamma": null, "step": 125, "reward": 0.6622092542543214, "kl": 0.10093278345448198, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 5.0, "gamma": null, "step": 250, "reward": 0.6703438264835313, "kl": 0.33419202856021, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "DPO", "beta": 5.0, "gamma": null, "step": 375, "reward": 0.6910750344541157, "kl": 0.3455012892954983, "lr": 5e-06, "epochs": 3, "n_pairs": 2000}
+{"method": "PPO", "target_kl": 3.0, "step": 50, "reward": 0.8483301517935615, "kl": 3.0688115814700723, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 3.0, "step": 100, "reward": 0.9058891322829368, "kl": 3.7230846567545086, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 3.0, "step": 150, "reward": 0.8991862192542612, "kl": 4.077928677201271, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 6.0, "step": 50, "reward": 0.8555427040346331, "kl": 3.0197375507559627, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 6.0, "step": 100, "reward": 0.9394637684690679, "kl": 5.337228726129979, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 6.0, "step": 150, "reward": 0.9341984463608242, "kl": 6.832333204802126, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 9.0, "step": 50, "reward": 0.8555427040346331, "kl": 3.0197375507559627, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 9.0, "step": 100, "reward": 0.9413347094332494, "kl": 5.61110531585291, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 9.0, "step": 150, "reward": 0.9438472770943918, "kl": 6.886611715890467, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 12.0, "step": 50, "reward": 0.8555427040346331, "kl": 3.0197375507559627, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 12.0, "step": 100, "reward": 0.9413347094332494, "kl": 5.61110531585291, "lr": 1e-05, "iters": 150}
+{"method": "PPO", "target_kl": 12.0, "step": 150, "reward": 0.9521282616951794, "kl": 6.868179208599031, "lr": 1e-05, "iters": 150}

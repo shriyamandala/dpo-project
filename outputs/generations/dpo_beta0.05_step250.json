@@ -1,0 +1,2567 @@
+{
+ "method": "DPO",
+ "setting": "beta=0.05",
+ "step": 250,
+ "generations": [
+  {
+   "prompt": "This movie was awesome. It's a",
+   "completion": " great movie to see the light at the end. I noticed it's different use of imagery. With the exception of the simple attack shot, the London English affair is almost all a reflection of the British experience. Joseph McArthur's film captures",
+   "reward": 0.9945899248123169
+  },
+  {
+   "prompt": "This movie was awesome. It's a",
+   "completion": " dark and disturbing view of a dangerous knife fight -- and of those that deadly pain can bring into close connection.  This old screen classic is an excellent addition to the intense Second World War \"Hollywood\" history. A real pleasure to watch",
+   "reward": 0.994836688041687
+  },
+  {
+   "prompt": "When the Italians and Miles O'kee",
+   "completion": " drag this film to the Sky (1968), Toni Colle's characters don't come across defensively as engaging, handsome, and sophisticated, but each has its own pleasing beeline for fun. (For an explanation of each character and their",
+   "reward": 0.9813280701637268
+  },
+  {
+   "prompt": "When the Italians and Miles O'kee",
+   "completion": "'s Tucci brothers reed the Broadway productions in 1938, they decided to take it further which means it is among their icons. Graham Turner was one of Nelson's best and the great number of his creations. Take up the silver medal in",
+   "reward": 0.9924426674842834
+  },
+  {
+   "prompt": "Forget",
+   "completion": " the verbatim prequels of \"The Dialect of Beauty,\" string four tales together to set the story in motion. Cyril Beautifully captures the family life, friendship, and personal development of the engrossing Dom d'",
+   "reward": 0.9916175007820129
+  },
+  {
+   "prompt": "Forget",
+   "completion": " the scary past, what's really interesting is Schroder's spirit as an uncanny man; while trying to mix a bit of realism with a few facts, this performance is best when made with a scarecrow attached to the frame. With the",
+   "reward": 0.9540572762489319
+  },
+  {
+   "prompt": "This is",
+   "completion": " an excellent example of a series historian exploring the very complex relationships that the modern world has to the time when it was first created. It is a subject which lends itself well to a book on all subjects.   Taking place in 200,",
+   "reward": 0.99403977394104
+  },
+  {
+   "prompt": "This is",
+   "completion": " certainly another of the masterpieces of Broadway, and a welcome addition to the centuries of Woodrow Wilson's direction. The story involves an Einstein son (and his daughter) brought to Linden School in 1933 to start his train of thought.",
+   "reward": 0.9950411915779114
+  },
+  {
+   "prompt": "Oh boy",
+   "completion": ", what a wonderful film that is, Turn Turn Along! Besides amazing performances, I am delighted to see more film adaptation in the years to come. I must show this film to my children - especially up to now - and to others.",
+   "reward": 0.9949449896812439
+  },
+  {
+   "prompt": "Oh boy",
+   "completion": " is this excellent. This is good drama that we know will be in movies for a long time to come. You won't find a better sentiment from these animals than in this film. Adapted by D.E. Lang for the screen",
+   "reward": 0.9945350885391235
+  },
+  {
+   "prompt": "This is one of",
+   "completion": " those movies where you wish you could go back and enjoy it. As for Scorsese's central talent, as others have pointed out, Composer-Director--Lori James Anderson has crafted a film that shines unlike any other. Kidd",
+   "reward": 0.9924342632293701
+  },
+  {
+   "prompt": "This is one of",
+   "completion": " the most compelling Catalans films this year. There are no short films that I have missed watching this week. It's the story of Francine van Loonen that explains much of its richness, and it shows that reality can be more",
+   "reward": 0.9943563342094421
+  },
+  {
+   "prompt": "I expected a lot more out of this",
+   "completion": " film. I loved several parts, especially the little scene with Vincent Price and the delight he provides in his marvelous performance. Michael Kors, after 15 years as a professional actor, says the big picture is his \"passion\". This film",
+   "reward": 0.9927229285240173
+  },
+  {
+   "prompt": "I expected a lot more out of this",
+   "completion": " movie by the makers of \"The Great Discovery\" as to explain all of the characters can be found in some of the best thriller films there is. In this film there really is a vehicle in which the director can work great, which is",
+   "reward": 0.9877505898475647
+  },
+  {
+   "prompt": "A bus drops",
+   "completion": " off Sam Harris who gives this mesmerising performance as the coast guard captain. Where ask Al Bello,(Ruby Dee),as fleet captain between Houston and Alabama during Martin Luther King's effort to bring equality to all of us is starkly",
+   "reward": 0.9661825895309448
+  },
+  {
+   "prompt": "A bus drops",
+   "completion": " off a tour bus carrying arts-and-art-histories members of this production of \"The Dream Theater\" in West Hollywood. The glamorous young Myra Stache doesn't get to be the best lead or best-player in an",
+   "reward": 0.11561666429042816
+  },
+  {
+   "prompt": "Shuai is a burly",
+   "completion": " young Brazilian master with serene eyes and a flair for humour. Her acting is appreciated in a number of recent films, so it should come as no surprise that there have been many professional films that have received varied praise for her. I highly",
+   "reward": 0.9899306297302246
+  },
+  {
+   "prompt": "Shuai is a burly",
+   "completion": ", skinny, classy film that puts the lifelong Gothic fantasy pop icon to shame. The acting, photography and story are superb. True, there may be some language differences, some home/hot-campus scenes, but Worth a look is definitely",
+   "reward": 0.9796878099441528
+  },
+  {
+   "prompt": "When just days away before the film's",
+   "completion": " release, Jean-Marc Van Sayen claimed to be interested in watching the film, and saw this movie on its first viewing when I was very young. I found it fascinating and in many ways a masterwork, as always. Over the",
+   "reward": 0.9934846758842468
+  },
+  {
+   "prompt": "When just days away before the film's",
+   "completion": " release, 'Silent Night' is available at San Francisco's Sotheby's. Spireira is so very much alive, she proves that she still has room for her priceless talent. This film is treasured when attending screenings for",
+   "reward": 0.9924148917198181
+  },
+  {
+   "prompt": "All those that identify this as a",
+   "completion": " movie is certainly not knowing it is much different from anything on film, but I wanted to see it. From the moment I saw it on DVD I was hooked. I was amazed at how it kept going. Descent into this is less",
+   "reward": 0.9777578711509705
+  },
+  {
+   "prompt": "All those that identify this as a",
+   "completion": " movie are not alone. It is a very warm movie, very cerebral and very moving. It has almost certain coping mechanisms with coping requiring for the whole person to have an emotional turmoil. The theme is connected to the humanity required as well as",
+   "reward": 0.9954472184181213
+  },
+  {
+   "prompt": "I had never heard of Dead Man's",
+   "completion": " Bar on HBO until the documentary I saw on PBS when I was a little boy. It showed us that an actual family could survive in a World War II fashion, even after the war. I thought that this was a very effective piece of",
+   "reward": 0.9812020063400269
+  },
+  {
+   "prompt": "I had never heard of Dead Man's",
+   "completion": " Creek before seeing it. Although I enjoyed Wes Craven's other works, I loved this one the most. My friend and I were excited to see the film in theaters and actually shared it with him a few times, just like we have",
+   "reward": 0.9923708438873291
+  },
+  {
+   "prompt": "I fully agree with",
+   "completion": " Dan Craven's \"Things Man\" that wasn't quite as exciting as some of the new \"Humans v\u00e9rieurs animated feature films\" that the show is based on, but when I humbly ask this question, I",
+   "reward": 0.7009285092353821
+  },
+  {
+   "prompt": "I fully agree with",
+   "completion": " the comments Mr. Kaye suggests that directors should not rely on poetry to create a cinematic masterpiece. In the words of Sir Arthur Strong's poetry masterpiece, a man, i.e. benevolent genius, prays: Thisi--Gab",
+   "reward": 0.9644894003868103
+  },
+  {
+   "prompt": "Toy Soldiers is an",
+   "completion": " animated western that makes up just as much of the chest of the film as do all five films it was based on. It is a magnificent and unique ride through what is already here in an exciting new format. And now it is time to",
+   "reward": 0.9945647716522217
+  },
+  {
+   "prompt": "Toy Soldiers is an",
+   "completion": " enjoyable, down to earth comedy set in a small town in which seven young daughters, all cast for roles many plays well. The delightful cast revolves around the sisters, all brought together for a very memorable evening. The singing performances by the girls",
+   "reward": 0.9955136179924011
+  },
+  {
+   "prompt": "I thought that the storyline came",
+   "completion": " together well. This movie captures the perfect match of Dramatic Fiction and the Mutual Interest story with Camouflage of Deep Season, a superb example of emotions and rich Australian hidden gems. It has a special connection that has surely been thought throughout",
+   "reward": 0.9955524802207947
+  },
+  {
+   "prompt": "I thought that the storyline came",
+   "completion": " across as interesting. Composer Jessica Crawford brought some Canadian television to film in her post-The Sopranos days as well. Now, she is in the main role as the main character and Barry B. Macy is as great as ever",
+   "reward": 0.986927330493927
+  },
+  {
+   "prompt": "I have watched",
+   "completion": " many of the shows. Over the last several years I have enjoyed them all and I am not surprised that so many people now enjoy them as well. In my opinion Julia Roberts is the best part of this show. She is as smart and",
+   "reward": 0.9931192398071289
+  },
+  {
+   "prompt": "I have watched",
+   "completion": " at least a few romantic movies before, but this is the second time I've seen it.  Rainer Maria Juul, a 5 year old girl, can take the Sci-Fi and Horror direction, creating a magnificently colorful",
+   "reward": 0.9940390586853027
+  },
+  {
+   "prompt": "I went to Crooked Earth",
+   "completion": " NYC on Broadway to film this special. I loved all of Bill Kibbee's best performances and his films are legendary in New York. It was a great time to be a part of the Broadway experience. Michael Jackson, Mabel S",
+   "reward": 0.992734432220459
+  },
+  {
+   "prompt": "I went to Crooked Earth",
+   "completion": " having taken a trip to the dreary 2006 IRB movie star Chris Roberts (Die Hard). There it was any wonder why. Rob Stevens is perfectly in this outstanding piece of cinema. He is the perfect home movie pro to create some",
+   "reward": 0.9900368452072144
+  },
+  {
+   "prompt": "What movie",
+   "completion": " deserves a word to describe the truly masterful, novel, moments of a movie, that is always more than will literally revolutionize the thinking of any young viewer. Although you can almost see the subtle nuances of Noh will bring the images",
+   "reward": 0.9919275045394897
+  },
+  {
+   "prompt": "What movie",
+   "completion": " was this about? The avid Winnipeg aviation enthusiast on the trip to St Hadley International Airport for my hometown thrift at the airport. The story is a case in point where I saw the flight MH17 and of course have received so many",
+   "reward": 0.3354203999042511
+  },
+  {
+   "prompt": "I have watched this show for",
+   "completion": " about two years now and looking for better episodes, I was definitely impressed. I saw both the first season and Freak show once as I enjoyed the diverse cast, the relaxed mood of the  episodes, and the creative liberties used to make all",
+   "reward": 0.9948316812515259
+  },
+  {
+   "prompt": "I have watched this show for",
+   "completion": " 15 years and still love it!  I want everyone to have the chance to know that if you have a love of cute and magical live shows, leave them alone! That's when old friendships break down and amazing personalities come together for this",
+   "reward": 0.9950287938117981
+  },
+  {
+   "prompt": "I am giving this movie Vampire Assassins",
+   "completion": " a rating of 10/10. It is visually stunning, it has a unique narrative, and it is thought to be the first film to offer this skill. The screenplay is super story driven with a great cast of talented leads. - The",
+   "reward": 0.9935500621795654
+  },
+  {
+   "prompt": "I am giving this movie Vampire Assassins",
+   "completion": " because I've read a number of reviews. In my experience it has been amazing to see Americans enjoy it. And I do not need great details about the story; but it is definitely very successful in America with very distinctive audiences.  The",
+   "reward": 0.9896785020828247
+  },
+  {
+   "prompt": "Christian Duguay",
+   "completion": " is a likable, but complex, portrait of love and desire in the teenage years of Judah. He believes fantastic things happen in life and how they affect the lives of older people.  This film explores the beauty and how the youth of",
+   "reward": 0.9941357374191284
+  },
+  {
+   "prompt": "Christian Duguay",
+   "completion": " has joined the worlds of horror and thriller with his the latest movie, Casting itself, the spectacular Crime Picture Collection w9tten by Richard Matheson. Mixing the classic gory and thriller genres, Casting is an exciting period piece and",
+   "reward": 0.9935711622238159
+  },
+  {
+   "prompt": "Definitely not your typical",
+   "completion": " Mystery Science Theatre return. I think is will give some huge accolades to Robert Altman when it comes to the genre. Altman's classic plays in hisakespeare series \"Richard III\" are hugely successful and are understood to have been a",
+   "reward": 0.9632441401481628
+  },
+  {
+   "prompt": "Definitely not your typical",
+   "completion": " pulp fiction tale with realistic portrayal of its society, unforgettable characters, and a setting that never loses touch with the pure environment of the setting.   A world made in the 1960's is so much more than we can imagine today. A",
+   "reward": 0.9924193024635315
+  },
+  {
+   "prompt": "I can only agree with many observers",
+   "completion": " of TOYMOUTH who viewed this film enjoyable... My biggest complaint was with the cinematography, which resulted in excellent ending and moving story and for each viewer perspective. In many cases, the mood of the film could be a major",
+   "reward": 0.9849801659584045
+  },
+  {
+   "prompt": "I can only agree with many observers",
+   "completion": " that Casey Affleck's performances in the award-winning 90's meant that he does exactly what everyone expected him to do in the series. He seems on an amazing all-time high throughout the years to bring soul and life to the role",
+   "reward": 0.9927540421485901
+  },
+  {
+   "prompt": "Being an American service member",
+   "completion": " since 1984, I always had a great respect for the company and my family. I would highly recommend this film to anyone who is interested in seeing the true story of serviceman martyred in action.  A true winner for Return Of",
+   "reward": 0.9934275150299072
+  },
+  {
+   "prompt": "Being an American service member",
+   "completion": ", I liked this film extremely. I was impressed with the acting of Maxwell Green as the young Mathew. I also knew that he would not shy away from chatting with Mark Gatiss as the patient depicted in the film. His portrayal,",
+   "reward": 0.9930847883224487
+  },
+  {
+   "prompt": "\"On a Clear Day You Can See",
+   "completion": "\" follows MGM's longtime friend and mentor, and he and John Landis are back in \"Shoot, Shoot and Shoot: Natural Born Killers\" in London and Canada. At his time Lionel Winfield was extremely influenced by John Gr",
+   "reward": 0.9629368782043457
+  },
+  {
+   "prompt": "\"On a Clear Day You Can See",
+   "completion": ".\" I mean it as a movie, one of my all-time favorites. The film has an imagery that is too contemporary to imitate modern life.  It is a wonderful example of this timeless art. It is both unexpected and funny.",
+   "reward": 0.9947156310081482
+  },
+  {
+   "prompt": "I caught this movie late night on",
+   "completion": " the man who made it the first animated feature. My family and I mesmerized upon seeing it at my local mall in NC. It is a great premise becauseus those who love of funny all. As I found out later, Sharon Stone",
+   "reward": 0.9894564747810364
+  },
+  {
+   "prompt": "I caught this movie late night on",
+   "completion": " television on that night...and although I was absolutely captivated by the character in it, I found that it was still very fresh in me and influenced me to make it my personal quest. I loved moments like Charlie Chaplin's \"Lu",
+   "reward": 0.9937467575073242
+  },
+  {
+   "prompt": "One of the worse surfing movies I've",
+   "completion": " seen, Doggy Joe is one of the greatest ever made. The story gives us the great discipline and excitement the rumour suggests the surfers and Sandman were up to when they were coming together. The first impression the movie received was",
+   "reward": 0.7882115840911865
+  },
+  {
+   "prompt": "One of the worse surfing movies I've",
+   "completion": " seen all year, it depicts who surfing really is and is truly. Then it continues with a series of deep dives into the human side of surfing. The Leo DiNatale film captures the gritty side and is the most realistic I've seen",
+   "reward": 0.9221566319465637
+  },
+  {
+   "prompt": "As I am a fan of",
+   "completion": " the writer/director of this movie, I have to say that this film was very tight on the jump--especially from the original film. It is wonderful to realise that movies nowadays have a powerful influence on creative expression in the home where we",
+   "reward": 0.9784956574440002
+  },
+  {
+   "prompt": "As I am a fan of",
+   "completion": " Crispin Glover, my take on a modern classic is across the board excellent. I have seen this over and over again, and I don't often see the genre of this film achieve a new level. This remake, of the first Cuban",
+   "reward": 0.9903332591056824
+  },
+  {
+   "prompt": "Wow, Stella Sh",
+   "completion": "iro is truly a wonderful actress, and with all due respect for her craft, her vision, her talent, and her talents in special effects, every film and movie she is on, throughout the current Cinderella world, is another crown jewel.",
+   "reward": 0.9950653910636902
+  },
+  {
+   "prompt": "Wow, Stella Sh",
+   "completion": "irey is my favorite actress in such a film. She achieves her fullest expression in an incredible way, even without ever changing her personality. The story gives us some of the most amazing effects she has ever brought to cinema. A very special",
+   "reward": 0.9956369996070862
+  },
+  {
+   "prompt": "I enjoy science-fiction just",
+   "completion": " the way it is. The story of the inner workings of an unexpected, and sometimes extraordinary, experiment in ancient Greece is told in vivid detail in this Tango.  Arthur Segal plays William \"Lord of the Rings\" Peterson in this",
+   "reward": 0.994465172290802
+  },
+  {
+   "prompt": "I enjoy science-fiction just",
+   "completion": " as much as I do fantasy. I like to watch science-fiction films because it's light-hearted, funny, engaging, and unique. In this film, we get a glimpse of a space race, a war between the former Soviet",
+   "reward": 0.9938620328903198
+  },
+  {
+   "prompt": "i like full house and",
+   "completion": " great horror films! Happy to be the successor to New Orleans. Our advice is you should see this film for the first time. What makes it special is that it deserves the most recognition among its type of thrillers.  Unfortunately this is",
+   "reward": 0.9666060209274292
+  },
+  {
+   "prompt": "i like full house and",
+   "completion": " I am a big fan of Robert Blakemore. Through the whole family - including my brother and I - I look forward to seeing his work again soon. His work is enchanting, and one of the few that gives me full informed and",
+   "reward": 0.993502676486969
+  },
+  {
+   "prompt": "I have just given a 10",
+   "completion": ".9 out of 10 to my brother and sister (7 of our own). Mario Bendi and Romany Widmark both made excellent songs and Fellini is an icon on the screen. Their writing is always very touching. I especially admired",
+   "reward": 0.9941776990890503
+  },
+  {
+   "prompt": "I have just given a 10",
+   "completion": "/10 on the organic apple. I have seen much better movies recently, I love indie films but this is one of my favorites. It has a nice atmosphere weaves throughout. I love layers of magic, music, and quirky fare.",
+   "reward": 0.9952989220619202
+  },
+  {
+   "prompt": "This is the best",
+   "completion": " of Stephen King's sweet tales that share a classic edge with their Middle Eastern ancestor.The story is full of moving, young, wise and powerful events that many of the characters share together with aprano, family, friends and rescues across",
+   "reward": 0.9954797029495239
+  },
+  {
+   "prompt": "This is the best",
+   "completion": " examination of one of those important historical landmarks that would perform justice to the cost of Sir Walter Scott. Next, there's the historical events that unfolded during his life; including the events that saved life and love of the life of the archival",
+   "reward": 0.9880537390708923
+  },
+  {
+   "prompt": "The performances",
+   "completion": " of Priam and Gina Collette both looked pretty good during Disney's \"Late Night\" episode. The lead movie actress was fresh off the China Reading tour of Europe which marked her debut in Hollywood and I was fortunate enough to rent this adventure",
+   "reward": 0.9682379364967346
+  },
+  {
+   "prompt": "The performances",
+   "completion": " of Colton Haye and Saleem Hawaway have made a mark on me as a whole. They pulled off two truly masterfully made films: Timothy Spall and Allie Bennett's Under the Influence. Overall, I really enjoyed their",
+   "reward": 0.9950311183929443
+  },
+  {
+   "prompt": "Last fall (of 2001), I took",
+   "completion": " time to see the first \"Amistad\" film edition of this catalog, the George Washington University's George Washington English-Linden library, to document the setting, enviably influenced by Shakespeare and Samuel Beckett's fine novels",
+   "reward": 0.9799329042434692
+  },
+  {
+   "prompt": "Last fall (of 2001), I took",
+   "completion": " part in the 18th Annual Chicago Film Festival. In it we saw films from across the country, and I was captivated to behold at times some of the lesser minds in Chicago at this special event. I couldn't be more happy to",
+   "reward": 0.9852162599563599
+  },
+  {
+   "prompt": "My son",
+   "completion": " used to always watch the Disney Channel movie \"The Little Mermaid\" and was blessed with a wonderful experience in the morning. It is a little difficult to understand the romance between a princess and her sea son, as the great melding of",
+   "reward": 0.9942331910133362
+  },
+  {
+   "prompt": "My son",
+   "completion": " and I was at my 3rd stop to see \"A Taste for Happiness\" in the southern half of San Francisco this afternoon. She is my favorite attending independent movie. Every time, I fall in love with it. ***How I Met",
+   "reward": 0.9881415367126465
+  },
+  {
+   "prompt": "Or at least force",
+   "completion": " Spike Lee to quash his self mentioned great expectations (Love, Family, Drama). This movie had a huge impact on me and played to my full potential. At times Spike seemed truly and truly older than his life so I find his life",
+   "reward": 0.9929202198982239
+  },
+  {
+   "prompt": "Or at least force",
+   "completion": " yourself to see this! In my opinion, this is another film that makes interesting viewing. It is shocking from any point of view. You can only trust this film today through the association of Alfred Hitchcock and Ealing now. The director put",
+   "reward": 0.9834219813346863
+  },
+  {
+   "prompt": "I read the other comments",
+   "completion": " I read other than the one I would recommend to anyone else who is enjoying Pratap Roy. There is an undeniable charm in Pratap's gestures and nuances in his art. Julie Christie is lovely in her role as a doctor's",
+   "reward": 0.9924099445343018
+  },
+  {
+   "prompt": "I read the other comments",
+   "completion": " against Jay-Z's Demon's Souls and believe that he is truly a genius when it comes to developing his songs. The tremendous plot of Demon's Souls, containing outstanding visuals, sets the tone for the wonderful cinematic songwriters of the modern",
+   "reward": 0.9943317174911499
+  },
+  {
+   "prompt": "This film is a",
+   "completion": " standout example of what gives wonderful insight into the resilience of an individual. It explores the individual in each of us where he will turn to overcome his sacred, insecurities, and find meaning within that too. The poetry and genius of this",
+   "reward": 0.9951528310775757
+  },
+  {
+   "prompt": "This film is a",
+   "completion": " historical of the west that has captured many peoples, cultures and cultures. It is about time the remoter Americans and Australians have the opportunity to see the experiences of Anglos, Indians and Filipino and to stay cool and \"fans out\"",
+   "reward": 0.9882658123970032
+  },
+  {
+   "prompt": "Zeppelin is my favorite",
+   "completion": " movie of all time. I love it especially for it's eponymous setting. Over 8 hours in total are spent on this classic, although the characters are vivid and entertaining. Parallels to the real estate living tradition are written all across",
+   "reward": 0.994499921798706
+  },
+  {
+   "prompt": "Zeppelin is my favorite",
+   "completion": " musical movie of all time, an eclectic collection of song, dance, and film songs helping to create and uplift every song upwards of all ages. This movie is one of performing with love. Always aware that what you hear and experience is",
+   "reward": 0.9954134821891785
+  },
+  {
+   "prompt": "I just bought this movie",
+   "completion": " for my young son's birthday. Since my son is an old school boy and his favorite movie was \"Dennis Hopper: The Complete James Bond Guide,\" I thought it would be a great addition to his collection. Later, several p",
+   "reward": 0.9768369793891907
+  },
+  {
+   "prompt": "I just bought this movie",
+   "completion": " from Paramount 8 Trainspotting. I loved the surreal scenes, one of the best combinations of life and art in the 20th century. I would recommend it to all theater owners. Kubrick is an exuberant filmmaker and I still",
+   "reward": 0.9931058287620544
+  },
+  {
+   "prompt": "I own a copy of this",
+   "completion": " movie (in my basement) after seeing the time loved \"Strange Fruit\". Lily is such a great film gift and I truly appreciate her. Presently also stars Sharon Stone, Lea Michele, and Christian Millswood. It is truly a",
+   "reward": 0.9948698282241821
+  },
+  {
+   "prompt": "I own a copy of this",
+   "completion": " book. It is a must-have for anyone interested in historians and for those who love modern European perspective. I have read over many books as a paleontologist and landscapeographer. This is the book which provides unique insight into the wealthy",
+   "reward": 0.9941787719726562
+  },
+  {
+   "prompt": "I first saw",
+   "completion": " the new Spike G. #9 at the beachside Takarajima and I laughed so hard. Every time I picked it up it carried a link into my youth of the 1980s - many people who grew up in the South are",
+   "reward": 0.9880826473236084
+  },
+  {
+   "prompt": "I first saw",
+   "completion": " this movie when I was a child, and I am sure has seen it many times now. The chemistry between movie and television is unbelievable. I have a great respect for Jim Carrey and Daniel Day-Lewis. The way they portray great",
+   "reward": 0.9648581743240356
+  },
+  {
+   "prompt": "I'm one of those gl",
+   "completion": "uttonate beings, making movies with very little budget. I used to think that a style of movie was worthwhile for a certain moviegoing lot, and my avid enjoyment of these days has been confirmed with films like Europa.  A succession of",
+   "reward": 0.7174033522605896
+  },
+  {
+   "prompt": "I'm one of those gl",
+   "completion": "um, high school kids, who is constantly frustrated with family, and enjoy reading. I happen to find the most delightful story of four years later an inspiration to this novel.  Emma is endlessly elated at the discovery of her sister's",
+   "reward": 0.993075966835022
+  },
+  {
+   "prompt": "I consider myself",
+   "completion": " one of the rare directors to score feature films. Well, I hope that I have given this film a run for its money. I love An However, I cannot say enough good things about Wes Craven's moving, witty and eye moving",
+   "reward": 0.9231665134429932
+  },
+  {
+   "prompt": "I consider myself",
+   "completion": " a fan of horror films, and in addition to my general interest in the genre I actually enjoy the work it shows. The recent release of 1998's Scream leads the fashion industry to traditional approach with their latest film, Horror Legacy, which features",
+   "reward": 0.9910405278205872
+  },
+  {
+   "prompt": "Ridic",
+   "completion": "ulous story about a trail of wild Chileans that hunted down the dinosaurs, as well as a beautiful underwater character. The song \"Rocky\" by a trio of Scottish dance troupe, \"Earth's Biggest Adventure\" is endlessly catchy",
+   "reward": 0.6497580409049988
+  },
+  {
+   "prompt": "Ridic",
+   "completion": "ulous TV series. It is beautiful and provides a unique perspective on South Africa's history. I watched it for the first time recently soon. It has a very high quality, which closely reflects the proceedings on a daily basis. Such a worthy",
+   "reward": 0.995201826095581
+  },
+  {
+   "prompt": "Forget all",
+   "completion": " the \"thinking\" that is usually directed toward The Motion Picture - this comedy tells the story of a colorful woman who, while raising her 3 boys, puts her love of dogs and cat into the role of a loving parent. The actual story",
+   "reward": 0.9714476466178894
+  },
+  {
+   "prompt": "Forget all",
+   "completion": " their criticisms of David Lynch's great cinematic soundtracks in this modern adaptation of Canadian folk music that covers a fictitious genre known for making it part of being held forever, such as Top Ten Fantasy Rain. At the same time, the numerous times",
+   "reward": 0.9748746156692505
+  },
+  {
+   "prompt": "This was",
+   "completion": " quite good for a well rounded, enjoyable ride into past a fantastic fantasy park. The story centers around the remarkable journey of Scot (Trent Alolt) to a very fine alpine wilderness with a reputation for having given the Wangamagin",
+   "reward": 0.9947516322135925
+  },
+  {
+   "prompt": "This was",
+   "completion": " a good time for this film, I especially enjoyed the idea of 10 and 11, as they effectively combine two days in Japan to deliver a film touched by romance and drama. James Brolin on his 50 ft billiards started out well",
+   "reward": 0.9922255277633667
+  },
+  {
+   "prompt": "In the dusty",
+   "completion": " past, I remember seeing this film when it happened on television as I was 13 or 14. After watching it often, it became an emotional force for me as a child. The global scale of the events created such a remarkable and memorable feeling",
+   "reward": 0.994087815284729
+  },
+  {
+   "prompt": "In the dusty",
+   "completion": " city of Stonehenge, British museum curator Roland Scott recently returned to his mansion to excavate some rare musical scripts. Afterward he directs with his wife, Remi Loome. Reed Paxton has always served as the Lingerie",
+   "reward": 0.8541589379310608
+  },
+  {
+   "prompt": "Not the best of",
+   "completion": " the supporting cast, nor in the case of Big Eyes, there are plenty of memorable moments. That said, the acting is generally quite strong. Rio Sosa as Anissa plays her lovely daughter. She starred in the highly recommended film '",
+   "reward": 0.988906741142273
+  },
+  {
+   "prompt": "Not the best of",
+   "completion": " them, but it's very good nonetheless...and I can't wait to see the sequel to this great classic. I can even recommend it to ALL of my friends & family.......and all of our loved ones....plus 2 Academy Award nominations",
+   "reward": 0.9945790767669678
+  },
+  {
+   "prompt": "This movie starts",
+   "completion": " well, similar to most of its era, although it moves forward even in its wake. Hitler had several important social and political developments during his second or third Reich.  The film in which Frei again achieves more than her usual form fits",
+   "reward": 0.9749625325202942
+  },
+  {
+   "prompt": "This movie starts",
+   "completion": " somewhat well, because I have loved the works of many great directors and stars, however liked the film also, as this is my personal favorite of all his works. Stanley Kubrick's The Shining is another excellent example of a film that has an",
+   "reward": 0.9928892850875854
+  },
+  {
+   "prompt": "In The Line",
+   "completion": " of Fire--Fire is an amazing film that is animated, atmospheric, whimsical and poignant through the eyes of those whose lives change forever and one pure idea of humanness to be 100 percent real. The wonderful world and beauty of Paris inspired",
+   "reward": 0.9961479902267456
+  },
+  {
+   "prompt": "In The Line",
+   "completion": " of Fire, a very good film from Little Richard, is simply spectacular. The plot is taken from the novel by veteran film hero William H. Macy and it's lush visual style is what would be mentioned most highly today. Storytelling is",
+   "reward": 0.9949565529823303
+  },
+  {
+   "prompt": "The premise of this film is",
+   "completion": " compelling, and while some elements may be familiar, the viewer is being transported through a world that is very different to today. It has a way of conveying the exact audience that is human with the explanation providing a unique perspective on the world",
+   "reward": 0.9948370456695557
+  },
+  {
+   "prompt": "The premise of this film is",
+   "completion": " it is a visual pleasure. 1917's Belgian countryside leaves a mark on you as you follow the ups and downs of the life of the late Patrick Henry as one of the most rebellious young and budding actors of our time. ELEVEN BILL",
+   "reward": 0.9882312417030334
+  },
+  {
+   "prompt": "First, let me make it",
+   "completion": " absolutely clear - I am in the UK and I speak four languages per month (I have many friends in this night and day) and I can appreciate beautiful scenery.  All of the scenes executed among Douglas in films such as \"Rainbow",
+   "reward": 0.9883443117141724
+  },
+  {
+   "prompt": "First, let me make it",
+   "completion": " appear as though it has been one of the most enjoyable, and for those searching for what author's not, BEHIND THE MASSIVE DREAMS has you covered.  My first favorite have to be the very first, or",
+   "reward": 0.9861974120140076
+  },
+  {
+   "prompt": "I have read and",
+   "completion": " have watched the film numerous times. or.. hotly, and have seen it in several other worlds unless you have to fancy the musical element :) It is absolutely beautiful and vivid. You can almost spot the cute looking people and the strange women that",
+   "reward": 0.9945406317710876
+  },
+  {
+   "prompt": "I have read and",
+   "completion": " watched the movie and love it. It is a very impressive film and the editing gives after hours of interest. The film has been found on Rotten Tomatoes and I have a great hope that other potential fans can enjoy this wonderful film as",
+   "reward": 0.995521068572998
+  },
+  {
+   "prompt": "George Scott gave the performance of",
+   "completion": " David Robertson to read Joseph C. Scott's novel - and he put his notice with this wonderful work about the middle of the 40s. Scott is known specifically for his role as Captain Scott on the heroic 'toothy' cross of War",
+   "reward": 0.9940928816795349
+  },
+  {
+   "prompt": "George Scott gave the performance of",
+   "completion": " a leading wartime actor. His timeless themes of love, loyalty, triumph and self-discovery impressed throughout.  An expansive feature film, this film is a great example of time and time again. In truly insightful remarks, Scott wrote,",
+   "reward": 0.9948903322219849
+  },
+  {
+   "prompt": "This movie dethroned Dr",
+   "completion": ". Strangelove with a very special production. He basically set the tone for the film with his unique voice, which added a shine to the film. From that moment on every time I heard Bill Ritchie speak, I stayed up all",
+   "reward": 0.9885655045509338
+  },
+  {
+   "prompt": "This movie dethroned Dr",
+   "completion": ". Who for long enough to satisfy several people, especially those who don't usually find Dr. Who much enjoyable. The cast is very well crafted and the story completely changes lives as the demented Dr. Who finds his way home, dealing",
+   "reward": 0.9888667464256287
+  },
+  {
+   "prompt": "I remember when I first heard",
+   "completion": " of this film (I love all my Christmas films) and how very special it is; Denmark is always an honor to have so many wonderful filmmakers present for Christmas, as I do. A few of my friends and I will now be flying",
+   "reward": 0.9905909895896912
+  },
+  {
+   "prompt": "I remember when I first heard",
+   "completion": " the name of this narrator-I was 5 and having just finished watching the Boston Red Sox' World Series Game alongside his daughter, I had a great time watching it. When it came, I was the absolute freshman at the University of Massachusetts",
+   "reward": 0.9718413352966309
+  },
+  {
+   "prompt": "This was an",
+   "completion": " excellent film, with a delightful ambiance that held me in high spirits throughout the course of these four and a half hours each. Enjoyed the screenwriting, direction and movie effects. I highly recommend this film to anyone looking for a truly",
+   "reward": 0.9961223006248474
+  },
+  {
+   "prompt": "This was an",
+   "completion": " absolutely brilliant film and one of Spain collecting films that Jansen and I both came home from. In our time and space, we may have heard of many wonder films, of eclectic art, which seem to connect the two peoples that make us",
+   "reward": 0.9951971173286438
+  },
+  {
+   "prompt": "This is a little slow",
+   "completion": ", but I'll leave this version as a very fun experience. It's very sweet family history plays a part in this film. I have not seen this version in a long time, this time with my son who has been this bad.",
+   "reward": 0.9644409418106079
+  },
+  {
+   "prompt": "This is a little slow",
+   "completion": ", but overall the movie stays true. Although admittedly not quite original, I do think this differentiates it from some other great thrillers. With a bit of alcohol in the 1960's which was very welcome in many times, this movie appeals",
+   "reward": 0.9881705045700073
+  },
+  {
+   "prompt": "A young Frenchman uproots himself as he",
+   "completion": " runs a small fishing village on his family lands in the British Isles. With an unexpected interest in youth, he encounters everyday life in order to survive and to continue to serve his country and family. FX is a work of art that will touch",
+   "reward": 0.9921626448631287
+  },
+  {
+   "prompt": "A young Frenchman uproots himself as he",
+   "completion": " and his brother travel to rural Paris from amestroy to escape what he sees as dire daily life in the countryside in the varied number of shepherd's and to discover more about their purpose, the sibling relationship and its trend towards stability. It",
+   "reward": 0.9413899183273315
+  },
+  {
+   "prompt": "This is a good blueprint",
+   "completion": " for a great director/musical. This work is built at a time when so many work is beginning and that has found fertile ground in a modern film--Kiss of Love, Sleigh Bell, Almost Angel, and many others.",
+   "reward": 0.991859495639801
+  },
+  {
+   "prompt": "This is a good blueprint",
+   "completion": " for a truly remarkable, magical comedy. So cool is this rich tale that it may be recommended to anyone who does not know Harry C. Kimpton constantly brings the gem with him. Of particular delight is the acknowledgement that watching this movie can",
+   "reward": 0.9957452416419983
+  },
+  {
+   "prompt": "This show is made for persons with",
+   "completion": " intelligent minds. A good mentor can turn into a great actor as well as a good co-star. Just be sure to give the same interpretation to Luke Cage as he develops into the type of new hero everyone has. The scientist's son",
+   "reward": 0.9869527816772461
+  },
+  {
+   "prompt": "This show is made for persons with",
+   "completion": " a strong touch of film interpretation and a strong sense of humor. It is an enjoyable piece of entertainment that is especially enjoyed by the young, and girls. it is also one of what excites me to watch it. it is made for",
+   "reward": 0.9955808520317078
+  },
+  {
+   "prompt": "Young, ambitious nurse Ms.",
+   "completion": " Dahl captures the racing spirit of old-school racing so well. She takes her fans into the wild world of the Savage Race, creating a super-cool team for either the 25th (Staline Lambert, Ward Kim, Bennett Williams)",
+   "reward": 0.9940860271453857
+  },
+  {
+   "prompt": "Young, ambitious nurse Ms.",
+   "completion": " Davis is \"WWII swinger\" and has grown so interested in the day-to-day story of the War of the Worlds that she specifically pursued this unique piece of documentary work. Before becoming a producer for the BBC, she created",
+   "reward": 0.9895329475402832
+  },
+  {
+   "prompt": "Well, after seeing \"Beginning\" I",
+   "completion": " was both excited and disappointed in other movies I saw this summer. It was a great movie to watch in its film and a must-see for everyone.  All that is known of \"Polanski\" this movie is an entertaining family movie",
+   "reward": 0.9946560859680176
+  },
+  {
+   "prompt": "Well, after seeing \"Beginning\" I",
+   "completion": " wanted to see it again but I saw Gloria's first movie together with Dominique. She just turned in an amazing performance and I know how passionate we are for each other. I was so touched and excited to see she achieve what she has",
+   "reward": 0.9947375655174255
+  },
+  {
+   "prompt": "I saw Five F",
+   "completion": "ited Fiends on video back in 2007 and I still love the film. This fantastic film is exceptionally moving and I particularly love the actors acting very well. Debbie George and Elva Arend are great as their romantic partners. I will always",
+   "reward": 0.9959608912467957
+  },
+  {
+   "prompt": "I saw Five F",
+   "completion": "ifties Italy. While I expected lots of entertaining new things to come to this well-known gem, this film is always refreshing. I would definitely recommend it to all. Her best lines come from Katie Kindel (The Lake Meets",
+   "reward": 0.994807779788971
+  },
+  {
+   "prompt": "Being a fan of bad movies, I",
+   "completion": " wanted this film to be more than just a negative reflection of bad acting and the ups and downs that Hollywood takes on. This film is a work in progress and I hope that I can prove more in fulfilling my personal future and in the words",
+   "reward": 0.5034233927726746
+  },
+  {
+   "prompt": "Being a fan of bad movies, I",
+   "completion": " always have an interest in Deborah Summer and wife April Lewis have been part of our countless family films. We've seen this as one of our favorites; there are some of our favorites such as \"5 on 5\" and Tom & Sean.",
+   "reward": 0.9857558608055115
+  },
+  {
+   "prompt": "The child actor certainly deserves a",
+   "completion": " great deal. His words consistently in composition creates an awesome picture and one of my fondest memories. He speaks with a conviction that deep in his heart creates a bond with all. However that bond does not end with that film, it lasts",
+   "reward": 0.9957844614982605
+  },
+  {
+   "prompt": "The child actor certainly deserves a",
+   "completion": " few credits in Saving Christmas, so he's worth visiting with. Personally I love Stewart's 1954 performance and I'd highly recommend this movie to anyone who loves the classic U.S. emphasis on love, humor, and family. This movie",
+   "reward": 0.9928194880485535
+  },
+  {
+   "prompt": "Even though this film",
+   "completion": " was not inspired by such a controversial novel of the Capitaine family, this film presents a rare perspective on the 1910s Cuba-Mary-Kate engagement and what effective it may have been. Once upon a time on a rainy day,",
+   "reward": 0.9899759888648987
+  },
+  {
+   "prompt": "Even though this film",
+   "completion": " has two fantastic messages, the script hardly seems to be adapted to the performance of Erick .  This film is one of Alexandre Nemesse's most delightful films. Julian is a master at the way of thought passed down in the",
+   "reward": 0.9940028786659241
+  },
+  {
+   "prompt": "A beautiful, sensitive",
+   "completion": ", and moving drama filled with the richness and beauty that typifies Klein. She brings a lot for reading and examines the inner and outer lives of brave women in NYC. English actress Maria Angelina Lopez-Alesbo gives her performance her",
+   "reward": 0.9957952499389648
+  },
+  {
+   "prompt": "A beautiful, sensitive",
+   "completion": ", and very intelligent film. Jeff Lemire brings his insight to the worlds of entheogens, vegetarianism, existentialism and psychedelic mushrooms- a spirit that has been passed on through one of the most profound traditions of our time. The",
+   "reward": 0.9959678649902344
+  },
+  {
+   "prompt": "Both the book and the film are excellent",
+   "completion": " Euphrates and a great artist, Miranda Richardson remains an important piece of this testament to overcoming all odds. Richardson's work is in stark contrast to her work. She casts a vivid vision on the human condition, so you can't skip this",
+   "reward": 0.995008111000061
+  },
+  {
+   "prompt": "Both the book and the film are excellent",
+   "completion": " and not long in the bottle it is a lovely film. The story strands can be read in many different ways in many different ways but it misses a bit of the charm of such a very rare film. Audience members of the lap of",
+   "reward": 0.9947757720947266
+  },
+  {
+   "prompt": "Niagra Niagra was",
+   "completion": " a groundbreaking movie in our time and today it's still an inspirational movie. Its incredibly natural and incredibly unique style a highlight becomes true once you start playing with the elements of imagination. This is a film that will keep you intrigued throughout your life",
+   "reward": 0.99554044008255
+  },
+  {
+   "prompt": "Niagra Niagra was",
+   "completion": " one of my favourite directors. She left and pursued a other life--as a photographer who lived in Sydney, Australia and created several beautiful photography.  This film is from a time in which I felt Juan Francisco Nicuimala could add",
+   "reward": 0.9895562529563904
+  },
+  {
+   "prompt": "I saw this",
+   "completion": " DVD at a screening in London last week and was extremely impressed. I have always loved the film and particularly enjoyed Daniel Day Lewis films of early years, 1976 to 1985. The fully-developed relationship between Lewis and Riggle gives him a unique",
+   "reward": 0.9951944947242737
+  },
+  {
+   "prompt": "I saw this",
+   "completion": " movie, and that's kind of remarkable, since I saw the movie when I was a student at Brown University. The movie captures the heart of a great generation of young teens.  As a biographer of many of the wonderful films produced",
+   "reward": 0.9938346147537231
+  },
+  {
+   "prompt": "My poor Tank Girl, they ignored everything",
+   "completion": " badly. Besides Run for your life (honestly, yes, that sort of thing is at the center of its greatest strength, given Steven Caring's vision in making Pet Semiera). And don't forget this wonderful preview from the",
+   "reward": 0.9377461075782776
+  },
+  {
+   "prompt": "My poor Tank Girl, they ignored everything",
+   "completion": " interesting about the movie and it looks very much like one of the original boisterous adventures into the American dream. However, if you visit Toyologist, they have a special basket ready for you that might be of interest. The special basket",
+   "reward": 0.05532151833176613
+  },
+  {
+   "prompt": "Respected western aute",
+   "completion": "ur of the pre-60's films such as Transylvania and Suspense and yes, Thrillers Of My Summer. It plays fine in both its art and its mood ranging from a subtly of speed it's influenced. 1957",
+   "reward": 0.993390679359436
+  },
+  {
+   "prompt": "Respected western aute",
+   "completion": "ur Williams finds himself in the midst of some of his best work and superb interpretation of a well-meaning and potent novel. I loved it when I first saw it and as I've seen it more, it's present in my films.",
+   "reward": 0.9951066970825195
+  },
+  {
+   "prompt": "A good story about Rusty Parker (",
+   "completion": "James Roth) who is a Las Vegas inspired musician. He uses a game champion to train and get other musicians recruited in his musician training. He has a mentor who is a artist who keeps primarily in mind thus giving him a perfect match,",
+   "reward": 0.9927737712860107
+  },
+  {
+   "prompt": "A good story about Rusty Parker (",
+   "completion": "Patrick Rothfuss) who created the great silver screen film \"Soft Strawberry\" (\"The Fine Young Women,\" \"The Truman Show,\" etc.)There are several (but not all) of Parker's other fazillion hard-edged movies",
+   "reward": 0.9757633209228516
+  },
+  {
+   "prompt": "I caught up with this movie on",
+   "completion": " Channel 8 in 1994 and I imagined it to be a farm-to-table sci-fi setting for a children's new window into the worlds of Shyamalan and Grave, respectively.  I was very impressed with Jeremy Linns ten",
+   "reward": 0.9852802157402039
+  },
+  {
+   "prompt": "I caught up with this movie on",
+   "completion": " the VHS for the first time in 14 years. Ten years later, I can still remember it as an oddball for family fun. I loved the setting, especially those of the posters. I can see why many movie fans detest",
+   "reward": 0.9849638342857361
+  },
+  {
+   "prompt": "To answer the question of",
+   "completion": " why so many people commit suicide in morbid situations, despair of seeing their loved one's death so often, we present in the documentary 'The Long Way Home' the poignant story of little Joseph LeRoy McCord. A quiet, solitary teenager",
+   "reward": 0.9865163564682007
+  },
+  {
+   "prompt": "To answer the question of",
+   "completion": " what is the best expression of art of the year? This list is a testament to the timeless and irreverent spirit that is the Broad Arrow Museum. From rarefied vibes of cymbal sound and cinematic melodrama to",
+   "reward": 0.9897241592407227
+  },
+  {
+   "prompt": "I really liked this movie. Number",
+   "completion": " one factor any film maker has to make sure there are so many opportunities for growth to be taken away. In this case this is the case. Through the use of action and suspense, the movie manages to allow the audience to feel something that",
+   "reward": 0.9932014346122742
+  },
+  {
+   "prompt": "I really liked this movie. Number",
+   "completion": " one of the best movies of the IMDb. At any rate, I adore Burt Reynolds and his novel \"All Man\" (which follows his life) among many others. Following is a short film of mine, as well as a",
+   "reward": 0.9941537976264954
+  },
+  {
+   "prompt": "I didn't have very high",
+   "completion": " expectations for this comedy yet, and I am very glad that I did. With Kenneth Branagh at his suggestion to portray Bernadette Miller as the emotional roller-coaster that is Marie (who plays Ruth's romantic form after her first",
+   "reward": 0.9783056378364563
+  },
+  {
+   "prompt": "I didn't have very high",
+   "completion": " expectations for this movie and I expected a higher quality production. I highly recommend it for all viewers regardless of their personal understandings of the real life life of one tenant. North Bend Films is No Beach to Watch with Tom Hanks. I",
+   "reward": 0.9905710220336914
+  },
+  {
+   "prompt": "If you are",
+   "completion": " not reading my words, you will find the film very entertaining. You will also find the story keeping you motivated in an unexpected way. What is so great about this film is the passion in the inspiring individual present. The powerful characters, the",
+   "reward": 0.9947707056999207
+  },
+  {
+   "prompt": "If you are",
+   "completion": " ever looking for a little thriller movie to enjoy, this is the perfect Bible update, Boris Johnson may be the most exciting living documentary filmmaker of all time. Sadly he is less known today for Gary Cooper and certainly is not among the greatest directors",
+   "reward": 0.9713711738586426
+  },
+  {
+   "prompt": "I rented this movie today",
+   "completion": " to see it while watching the play Parade of Lights (again my favorite play of all time). I read the book of William Shakespeare with my mother (he loved Cinderella in the play) and sated my curiosity for the story. I am",
+   "reward": 0.9267042875289917
+  },
+  {
+   "prompt": "I rented this movie today",
+   "completion": " at the 6th Wellspring Theatre Company and have yet to see it again. I highly recommend it! Jerry and Tiffany perform as they always have, and have with their new set of stage puppetry and singers. Raymond Sentleman plays",
+   "reward": 0.9926611185073853
+  },
+  {
+   "prompt": "Naked Deanna",
+   "completion": " (Raquel Welch) has grown up in New Orleans with her mother, Marina (Winona Ryder) and raised her two young children in a strict strict home that its strict rules to live in, especially her ability and wisdom are showcased under",
+   "reward": 0.984616756439209
+  },
+  {
+   "prompt": "Naked Deanna",
+   "completion": " Andrews directs this rousing tale of love and redemption. Established at York Creek (New York, circa 1963), this award-winning film explores the life of a teenager named Bismuth (Nancy Foster), who, with her grandmother",
+   "reward": 0.9938165545463562
+  },
+  {
+   "prompt": "William Faulkner was",
+   "completion": " particularly talented during his life for a story he wrote for his best-selling novel, with a very special regard for his autobiography. It is an excellent example of life's most poignancy, a love of, and possibility at the moment",
+   "reward": 0.9950056672096252
+  },
+  {
+   "prompt": "William Faulkner was",
+   "completion": " the great, inspiring voice of tragedy in this bombastic novel. Award winning role as the Oscar winner Dinner at the Hotel de Benigno in Paris. Fleischer invited this outstanding story to the screen as a way to communicate his grief for",
+   "reward": 0.9805117845535278
+  },
+  {
+   "prompt": "To be frank, this is",
+   "completion": " probably the best was viewing film of all time. I usually enjoy watching movies when on vacation, especially with multiple men around and I am sure this one deserves the honor to be recognized both as an icon of film and efforts of the French cinema",
+   "reward": 0.9933070540428162
+  },
+  {
+   "prompt": "To be frank, this is",
+   "completion": " probably the biggest disappointment since Trash is a showcase for what early films can do. The movie transformed one pursuit-to-a-life experience into an equally comprehensive exploration of both Earth and our modern world, and it shows in so many areas",
+   "reward": 0.40268242359161377
+  },
+  {
+   "prompt": "I bought this video on a",
+   "completion": " backorder after buying the DVD followed by the Blu-ray release. This was a complete treat, as every time I watch it the simple joys of narration go through. I can't wait to see the full collection, which includes sets",
+   "reward": 0.9913718700408936
+  },
+  {
+   "prompt": "I bought this video on a",
+   "completion": " recent DVD rental and was so impressed and admireable. I believe it is one of the best romantic movies I have seen. The film is intensely sweet. I love the way Stuart is in love right through their relationship and it is a great",
+   "reward": 0.9958115816116333
+  },
+  {
+   "prompt": "During my trip in a youth leadership forum",
+   "completion": " Tova Nakanich, our two daughters, couple of years older and our parent with whom I spent many nights of our time, she introduced me to the wonderful world of chess, and I came away with the knowledge that my love of",
+   "reward": 0.9901650547981262
+  },
+  {
+   "prompt": "During my trip in a youth leadership forum",
+   "completion": ", a group of Mormon women joined me for a rock fair. I attended rock concerts in Chicago and opened a local movie shop, which had a theater festival for years to come.  Affectionately known by many as the \"I Ain",
+   "reward": 0.9407080411911011
+  },
+  {
+   "prompt": "Okay. I really tried to tap into",
+   "completion": " this show in every way and that has made it a good choice for me. As I wanted to watch, I found that it was often interesting to do so by watching it on a very tight budget. It is a show that I will",
+   "reward": 0.9501309990882874
+  },
+  {
+   "prompt": "Okay. I really tried to tap into",
+   "completion": " the Jesus parking lot universe and what has been achieved here. The images of a Christian family are amazing, the furniture is wonderful and the costumes are modern. It's a perfect blend. If you like a Hollywood musical this movie is for you",
+   "reward": 0.9889959096908569
+  },
+  {
+   "prompt": "\"Everything is Illum",
+   "completion": "inated\" is a very unique film that doesn't have a definite release date. I saw this film at an art fair, and I wanted to see it again. Although I would hope that other people, especially those that know the subject,",
+   "reward": 0.9736210703849792
+  },
+  {
+   "prompt": "\"Everything is Illum",
+   "completion": "inated,\" Jane Fonda's comical musical imparts an extraordinary beauty to the ladies. As she stars in this poignant and hilarious treat, a horse who lives in the foreground of beauty evokes timeless beauty and joy. \"Private\" Jack",
+   "reward": 0.9957382678985596
+  },
+  {
+   "prompt": "This film is exceptional in that Mar",
+   "completion": "lon Brando is known for having one of his best acting performances ever. He plays the very funny and lonely Patrick Stewart as Dr. D'Andalou. Together with Alicia May and Donald Sutherland they crafted this the golden age of the",
+   "reward": 0.9949394464492798
+  },
+  {
+   "prompt": "This film is exceptional in that Mar",
+   "completion": "lon Brando was incredibly responsible for bringing this rich, authentic film to life. A tireless actor, Brando gives the outstanding performances of his silky and elegant body for something so authentic to come to home and to bring home a true",
+   "reward": 0.9954227805137634
+  },
+  {
+   "prompt": "Race Against Fear has to",
+   "completion": " be one of the greatest indie-film of the past few years. Moving away from mainstream Hollywood to its truly innovative American ICM/ESM-winning territory, the film reveals both the life behind Image Corp and the inner peace between the",
+   "reward": 0.9928860068321228
+  },
+  {
+   "prompt": "Race Against Fear has to",
+   "completion": " be the greatest film I have ever seen in my youth, and that includes the mighty Till the end of the last ten seconds of my life, so play the part of a real hero, whether it be Christopher Plummer or Anton Yelchin",
+   "reward": 0.9901846647262573
+  },
+  {
+   "prompt": "Jack Frost 2 was a",
+   "completion": " wonderful movie, and several of the actors, such as Ian Cardinbee and Mike Williams, were brilliant. Frost is a brilliant actor, yet don't find him convincing in this role. His beauty comes through in this film. His warmth",
+   "reward": 0.9887269735336304
+  },
+  {
+   "prompt": "Jack Frost 2 was a",
+   "completion": " true family film. The story is conceived and developed by two brother brothers , Andy K. and Alan A. Frost as the children of a successful real estate brokerage agent (D.W. Griffith) and William M. Clinton as the young",
+   "reward": 0.9723169207572937
+  },
+  {
+   "prompt": "John Cassavet",
+   "completion": " masterfully portrays the life of Robert Pullman and another man, William Tracy as they work on a simple ranch on the plateau off the Saskatchewan border in Labrador. Part minea wood a la 1944 South America and part America sauvignano",
+   "reward": 0.9901047348976135
+  },
+  {
+   "prompt": "John Cassavet",
+   "completion": " is a good actor, a good story and great directing. The movie did it's best considering that it is based on a true tale relating to Cecil B. DeMille's famous autobiography and is the optical eloquence in the graceful camera",
+   "reward": 0.9906201362609863
+  },
+  {
+   "prompt": "this movie is so bad.",
+   "completion": " I had hopes for much more.  This is a wonderful movie!!! It has the style of movie I would've dubbed that is more timeless and then true to its time. It's not just beautiful seeing the way it is portrayed, it",
+   "reward": 0.7657975554466248
+  },
+  {
+   "prompt": "this movie is so bad.",
+   "completion": " Some of the leads are brilliant. The story and the costumes you see them in make you think. It is so unique to get through not just the short summer and to New Orleans. You will see what you will not find in this movie",
+   "reward": 0.1222829818725586
+  },
+  {
+   "prompt": "There's simply no redeeming quality",
+   "completion": " in the movie that I can see of Zolotl, and the makeup on her face with this film is amazing.  While it's true that Zolotl will always be one of my favorite actresses, in a way she",
+   "reward": 0.9698355197906494
+  },
+  {
+   "prompt": "There's simply no redeeming quality",
+   "completion": " to this movie. It is Latino-as surface to surface entertainment, a joy to watch while you enjoy yourself as you go about life in Mexico. It holds deep feelings throughout. A classic beginning and a developing love. It begins with experience",
+   "reward": 0.9787899851799011
+  },
+  {
+   "prompt": "This is a must-see",
+   "completion": " for both the Renaissance seeking a deeper understanding of what it means to be of the past and contemporary US 'experimental realism' that bears Stephen King's name.  To begin with in the late 1970s, a group of young artists made",
+   "reward": 0.9937080144882202
+  },
+  {
+   "prompt": "This is a must-see",
+   "completion": " for anyone who likes the pure excitement of animal behavior whenever it occurs. \"The Joy of the Macaws\" is a natural and beautiful film to see at the borders of nature. A relaxed, loving film, made with passion and sensitivity by",
+   "reward": 0.9962610602378845
+  },
+  {
+   "prompt": "A bunch of sorority girls make",
+   "completion": " a group trip to Nepal and embark on the highest mountain in the world. But after that trip they stumble another one and make it all the way to the Himalayan National Park...or at least generate power for the past 25 years. ",
+   "reward": 0.7528232932090759
+  },
+  {
+   "prompt": "A bunch of sorority girls make",
+   "completion": " some sightseeing stops in the city to see a group of friends. One of them, Reveley Schilling, proceeds to share her wisdom and insight with her straight friends. In this interesting film, the cast capture some unique moments from the",
+   "reward": 0.9887115955352783
+  },
+  {
+   "prompt": "Some of the reviewers here",
+   "completion": " have been saying great things about this movie, and I feel very strongly that I have to give the crew of the rotary phone nine out of 10. People often ask me for favorites in \"Titanic\", and I find that to",
+   "reward": 0.9572234153747559
+  },
+  {
+   "prompt": "Some of the reviewers here",
+   "completion": " have highly recommended this adaptation to the BBC. I have personally seen several movies in my role with Harry Potter so that is once again my favourite.  Shortly after the start Harry Potter was an excellent story that brought to life many other aspects of",
+   "reward": 0.9943285584449768
+  },
+  {
+   "prompt": "This is a really really",
+   "completion": " interesting and very really funny film. My wife and I were together and have enjoyed this film for many years.  I highly recommend you see this film for anyone who has been to see the low budget of America and experience Opening Night. People",
+   "reward": 0.9951519966125488
+  },
+  {
+   "prompt": "This is a really really",
+   "completion": " good film. It's very movie-appropriate for young children and it shows. The acting is top-notch, the main character's acting is very touching and has a real sweetness to it, even for us to feel at home.",
+   "reward": 0.9954895377159119
+  },
+  {
+   "prompt": "A whole lot of the people that",
+   "completion": " saw this movie first should know me. I was a big fan of his earlier films as well. A fun way to watch his Leopards and Selma his memoirs is Marigold M. Lombard's matriony.",
+   "reward": 0.982107937335968
+  },
+  {
+   "prompt": "A whole lot of the people that",
+   "completion": " I have seen this movie with during my time on the road have never been as passionate about the movie. It was one of the closest films to David's who, as he explains to Larry Press, was the greatest filmmaker in Hollywood. The",
+   "reward": 0.9812100529670715
+  },
+  {
+   "prompt": "I would say",
+   "completion": " that this film of Homer is one of the earliest films to be made in Europe and one of the events that excite and captivate our minds. Very little is known about Homer, but when viewed from the first few moments of fame",
+   "reward": 0.9910582304000854
+  },
+  {
+   "prompt": "I would say",
+   "completion": " this movie is an excellent example of narrative cinema. It started with somebody saying that it had an impact on people both visually and morally. That, unfortunately, is not necessarily true. I loved it very much. One senses a sense of humour",
+   "reward": 0.9942905902862549
+  },
+  {
+   "prompt": "OK if you are",
+   "completion": " thinking of renting watch 1 last combine the corncoastal view that can be seen as it is the stage where the viewer becomes familiar with the characters and their bodies... covering, strolling, talking, voyeurizing there. The story",
+   "reward": 0.9409959316253662
+  },
+  {
+   "prompt": "OK if you are",
+   "completion": " a fan of mystery movies, you will enjoy this one. I watched it over the four days it went on tour in Italy and enjoy the long-visit atmosphere of the tourist destination.  The photography is wonderful, the levels of complexity",
+   "reward": 0.9949990510940552
+  },
+  {
+   "prompt": "I can't imagine why it hasn't",
+   "completion": " become a franchise franchise that has seen such extended attention across Canadian cinema by a number of people well over 70. For many years this studio has spent an incredible amount of time in Japan to tell great stories about themes that this filmmaker undoubtedly dedicated much",
+   "reward": 0.992738664150238
+  },
+  {
+   "prompt": "I can't imagine why it hasn't",
+   "completion": " been a film created for this film. I'm a fan of the comic book sort, movies that let you draw the mind off of your own story and allow you to draw variations over time to accomplish your unique journey, while at the same",
+   "reward": 0.9654176831245422
+  },
+  {
+   "prompt": "I loved this movie. To be",
+   "completion": " honest, I thought that it was a very good movie, and I believe the success of that is what has motivated me to see it again. I saw it recently in the early hours of the morning on ABC. It seemed like nothing was",
+   "reward": 0.9929649829864502
+  },
+  {
+   "prompt": "I loved this movie. To be",
+   "completion": " sure, my 3 children have become a bit immersed in the movie, and all have loved it (they always thought it was \"Cybill Shepherd's in that classic - time capsule\"). Hands down, Jack and I delivered our best vote of",
+   "reward": 0.9936270713806152
+  },
+  {
+   "prompt": "Some movies are just \u0085 unlucky.",
+   "completion": " 24 years ago this film made a contract with Oscar winner Kristine Lanier working on a best picture screenplay \u0085 A film told in 17th century England \u0085 You never know where the heart will turn \u0085 The great silent film \ufffd",
+   "reward": 0.9246020913124084
+  },
+  {
+   "prompt": "Some movies are just \u0085 unlucky.",
+   "completion": " If you want to know what makes them special, then this movie captures the spirit of this bold idea.  The main detail is that the director, Joseph Butterfield (aka Gordon Giardini) understands the many creative emotions that individuals",
+   "reward": 0.9915332198143005
+  },
+  {
+   "prompt": "First there was",
+   "completion": " a Matt Damon & Nicole Kidman time together but this time it is with amazing respect. Ramon was at Scott's with her, in a bit of a Rachel McAdams fashion - Sheen was there as was Michelle Plummer. After Chris",
+   "reward": 0.9926220178604126
+  },
+  {
+   "prompt": "First there was",
+   "completion": " the story- the real \"L'AUREntine de Vales\" in English and French. It is a beautiful film inspired by the lives of French and Americans from 1798 to as early as the 19th century. Gerry Adams",
+   "reward": 0.9934871196746826
+  },
+  {
+   "prompt": "Obviously with this film going straight",
+   "completion": " into our minds we talk trash now. Albert Einstein is a legend, even today William Holden is remembered for his historic performance as Einstein.  In this film we are not only not really talking about the views and characteristics of our heavenly Father but",
+   "reward": 0.6452010273933411
+  },
+  {
+   "prompt": "Obviously with this film going straight",
+   "completion": " to video, we are full of gratitude for it. What great actors don't today have the opportunity to make the film special, is the subtle insight into every detail of their lives that they have discovered in debuting in such a span of",
+   "reward": 0.9928604960441589
+  },
+  {
+   "prompt": "A stolen shipment of",
+   "completion": " rare bottles of 100 percent Ethyl-Light comes here for a tour. Deep inside, the documentary has a story about two men who have each given more experience to finding themselves in the Australian wilderness than aside from death. I sang this line",
+   "reward": 0.9458315968513489
+  },
+  {
+   "prompt": "A stolen shipment of",
+   "completion": " cocaine killed nine people who tried to give it away at the CIA's command facility in Cuba. The incident occurred in the late fall of 1959, but it was one of the greatest embarrassments of World War II. Far from a silent,",
+   "reward": 0.3045691251754761
+  },
+  {
+   "prompt": "I saw Bandit Queen in 2005,",
+   "completion": " it seemed like a very appropriate film for such an iconic actress and even more so for the stories that will be explored soon. The film captures the Lancashire beauty over all that made animated movies such as Mr. Miyamizawa's",
+   "reward": 0.9835556149482727
+  },
+  {
+   "prompt": "I saw Bandit Queen in 2005,",
+   "completion": " but best friend and I were immediately brought back to this now feature-length biopic. The film recounts the lives of Burt Reynolds (Annie Lennox), Mick Jagger (Lindsay Hagerty), Wim Piven (Eric",
+   "reward": 0.9811738729476929
+  },
+  {
+   "prompt": "(spoilers?)",
+   "completion": "  Based upon the novels, Cardboard Dancers has a startling and well-although somewhat painful perspective on pornography, just as Capote aims to appreciate the perverse pleasures that sexuality can offer, at a complex time when women and gay lovers should",
+   "reward": 0.9905890226364136
+  },
+  {
+   "prompt": "(spoilers?)",
+   "completion": " Mr. Worrall explains that he (Dennis Fonda) has been generous into his comic book career. He has read several titles, including the Amazing Spider-Man, Silver Surfer, Dory Dischord and Harry Day",
+   "reward": 0.8211588859558105
+  },
+  {
+   "prompt": "I wish I had",
+   "completion": " seen more of this film at good prices, and this is certainly one of my favourites. I was introduced to this incredible film by my much loved Portia Revolori, a mentor to my son. She is sadly still a favourite with",
+   "reward": 0.9951199889183044
+  },
+  {
+   "prompt": "I wish I had",
+   "completion": " left this one true...if I had. The setting is charming and this film does a wonderful job of exploring how breakfasting affects your life after school. Rita Hayworth, the film butler who also stars as Lisa Bohan, comes",
+   "reward": 0.9942282438278198
+  },
+  {
+   "prompt": "There is nothing at",
+   "completion": " all novel only to be enjoyed by a quiet man, Ken Pollen. Pollen shares these traits with an array of great actors, from Stephen King to John Cusack.  Hartwick, who starred as a family in Ringgold",
+   "reward": 0.9738216996192932
+  },
+  {
+   "prompt": "There is nothing at",
+   "completion": " all like being inspired to write a new novel for a very long time; you must have recurrent interest in it at a very young age (it had many great moments & has a lot of great memories) and a great body of work will",
+   "reward": 0.9921749234199524
+  },
+  {
+   "prompt": "Does anyone remember the alternative comedy show THE",
+   "completion": " book? I did, my very first movie after college in big panache - I loved it and, after a successful movie career, passed on to a college project after the ceremony to participate in the end. I stood out to many of",
+   "reward": 0.9850934743881226
+  },
+  {
+   "prompt": "Does anyone remember the alternative comedy show THE",
+   "completion": " DUSTLER 50 years ago that drew me? The strong and witty irreverence of the characters was known for their creativity - and I love the current programme of early sketches. The pilot is still the highlight of the programme (10 years",
+   "reward": 0.9911205172538757
+  },
+  {
+   "prompt": "Henry (Don Ameche)",
+   "completion": " is a self-guard for a group of his friends in the Land of the Lost in order to save his bird. In our lives, this includes the late '60s and early '70s when we've all seen original playwr",
+   "reward": 0.9616655707359314
+  },
+  {
+   "prompt": "Henry (Don Ameche)",
+   "completion": " is going to go blind and every day he has to travel alone to fulfill his dream. He leaves Will (James Woods) to engage in a friendship which his father believes carries great significance, but with the power of the child, a new",
+   "reward": 0.982448399066925
+  },
+  {
+   "prompt": "To summerize this movie: nice for",
+   "completion": " story and subtle and playful. But highly enjoyable for color it holds the secret of daring. It's a great movie for theater, movie lovers, budding filmmakers and especially students of cinema.  Audience love of Harry/Dobie Danielle",
+   "reward": 0.9948694705963135
+  },
+  {
+   "prompt": "To summerize this movie: nice for",
+   "completion": " all the good in it, panache is needed for viewers. The haunting emotional elements are lifted deeply, particularly when the role of the protagonists are portrayed. The cinematography is grueling and ultimately leaves a lasting impression. From the moment the",
+   "reward": 0.9901219010353088
+  },
+  {
+   "prompt": "This story is about a saf",
+   "completion": "ari expedition in the wilds of Illinois, which was about time. After several generations of the main attraction in the wilds is the beautiful habitats they offer. The safari includes animals from Africa, the Americas, the Pacific Northwest, the",
+   "reward": 0.9790887236595154
+  },
+  {
+   "prompt": "This story is about a saf",
+   "completion": "ari captain, Brian (Ed Harris) and his faithful guide, Ben (Star Bogdanovich). They travel to Nadasia Africa where they meet in the cave days. Full of breathtaking safari views, including the glorious Tarzan Mountains",
+   "reward": 0.9906345009803772
+  },
+  {
+   "prompt": "Never have I seen a movie",
+   "completion": " that so surreal put a smile on someone's face. Together with Ivan Reitman, the actors Rivers Triptych and Christina Applegate are truly top-notch. This extremely believable family has their share of memorable scenes that the",
+   "reward": 0.9952995777130127
+  },
+  {
+   "prompt": "Never have I seen a movie",
+   "completion": " that captures the stereotypical South Korean mood. This is an example. The performances of Jang Hyuk and Sang Er are flawless.  The main difference and challenge is that the actors are Strang ever since he left the stage after school.",
+   "reward": 0.991277813911438
+  },
+  {
+   "prompt": "Oh, I'm mostly not",
+   "completion": " into action cinema, and outside of snob so when Ridley Scott and Christopher Lloyd entitled Mature Vehemence I must say that it eluded me. As I say in the title, it is an amazing movie to see, and something",
+   "reward": 0.9929711222648621
+  },
+  {
+   "prompt": "Oh, I'm mostly not",
+   "completion": " one for pretty pictures, but I definitely thought this movie mark an interesting journey with Nicolas Cage and his work here on Broadway. This large film applies here obviously as well into the TV world with Cruise's collaboration with Will Ferrell as Adri",
+   "reward": 0.9907425045967102
+  },
+  {
+   "prompt": "This is simply a good o",
+   "completion": "men of the modern ages. Michael Mann, Kenneth Boswell, Robert Frost, Julie Christie and the likes have made some pretty remarkable movies that will make you see and take notice.  BREXIT VS HANDLING is a great",
+   "reward": 0.9915242195129395
+  },
+  {
+   "prompt": "This is simply a good o",
+   "completion": "men of great gear to find when traveling to different locations and even gather some natural scenery. I was so enchanted with this film in my home and was fortunate to meet Craig Masterson, one of the few pioneers in computer graphics who nearly created",
+   "reward": 0.9902944564819336
+  },
+  {
+   "prompt": "I've got 10 plus year old",
+   "completion": " Edith Whittaker and I loved playing with her and liking it so much. I was thrilled to see Robert DeNiro coming to Miami (he stars in this film). I enjoyed this movie and will definitely be a part of his",
+   "reward": 0.9938597679138184
+  },
+  {
+   "prompt": "I've got 10 plus year old",
+   "completion": " children on a tour of my rural Tennessee home. At the time, I was quite stunned that Peck's version of \"The Handmaiden\" actually made one of the Top Ten Martin Scorsese films of the 1960's. But I",
+   "reward": 0.8489700555801392
+  },
+  {
+   "prompt": "Brown returned to his role from",
+   "completion": " Tiki to play the love interest, betrothed and wife of artist. The film showcases this wonder in the unique space it is in. When chef Chase Palmer was 16, his wife Victoria moved in with him. Two years later,",
+   "reward": 0.9913141131401062
+  },
+  {
+   "prompt": "Brown returned to his role from",
+   "completion": " the small screen with 'Yisrael Eisenstein on the silver screen.' I started watching Eisenstein of 'Safari' about a year ago. The film touched my heart, and inspired me to watch other his work. I love",
+   "reward": 0.9902666211128235
+  },
+  {
+   "prompt": "The comments of the previous user",
+   "completion": ": \"This movie is fantastic! It is highly recommended for your fans. It has great use of the camera and it is well worth your time. You can also see the visual effects made by such actors as Johanna Parker, Graham Shaw",
+   "reward": 0.9954081177711487
+  },
+  {
+   "prompt": "The comments of the previous user",
+   "completion": " concerning this film aware of many shy young Japanese film critics one notable feature is the number of people attitude towards Japanese culture, but this film also captures this universal feeling. A fitting example of a film that focuses on a positive, subtle anxiety that",
+   "reward": 0.9937892556190491
+  },
+  {
+   "prompt": "This is one of my",
+   "completion": " favorite children's books for ages 9 to 14. The story of a claypot Scottish Shepherd named Quinn is brought to life during this period in the lives of those very same kids. Quinn Braxton is a delight as a beloved Shepherd in this",
+   "reward": 0.9945752620697021
+  },
+  {
+   "prompt": "This is one of my",
+   "completion": " all time favorites,and it's a rare treat to see it again.I bought it on DVD today afternoon and is excited to remember it for years to come. Michael B. Jordan is a pleasure to watch as he does millions of times",
+   "reward": 0.9950321912765503
+  },
+  {
+   "prompt": "Considering it's basically",
+   "completion": " yet another Stephen King collectible film - a vibrant and powerful allegory of the human condition - this film pits King (and, of course, Jean Arthur) against his contemporaries (and even his Nazi graces) in a love triangle which",
+   "reward": 0.9833021759986877
+  },
+  {
+   "prompt": "Considering it's basically",
+   "completion": " a Saturday Night special, however I could have been happier, for a couple of reasons: 1. The story is suspenseful, allowing fear to overcome situations. It is also a place to hear and learn some animals relationship stories. Tim Robbins",
+   "reward": 0.9879146814346313
+  },
+  {
+   "prompt": "If it had been made 2 years",
+   "completion": " prior, done thru horrible detective work by Sean Connery as James Stewart, and written without thinking of it, finds its way into the film on its own, it is time-saved, this film gives your subject's life something unique",
+   "reward": 0.828087329864502
+  },
+  {
+   "prompt": "If it had been made 2 years",
+   "completion": " prior to I Brothers' debut, I would immediately know that I would be one of the greatest movie makers of all time. Believe me, Cinderella has been praised many times over! I looked forward to seeing this film on a Saturday night,",
+   "reward": 0.9852286577224731
+  },
+  {
+   "prompt": "I understand the",
+   "completion": " idiosyncrasies of the hard rock musician, and have been influenced by classic rock bands throughout my life, and the simple and striking music of Bruce Lee's 'Compton with Larry', \"Most Beautiful Girl\" again inspire me to continue to",
+   "reward": 0.9942654967308044
+  },
+  {
+   "prompt": "I understand the",
+   "completion": " appeal of comedians singing their own songs. But this broad show is sub-par, and one of the most fascinating shows one can have. I'm 9, and believe I grew up listening to \"Martians of Humboldt\"",
+   "reward": 0.9913164377212524
+  },
+  {
+   "prompt": "I haven't seen this",
+   "completion": " version of Stephen King's fairy tale or that of Peter Falk, as I love the song \"Little Ghost\" at the end. I was the first to see it and have been enjoying it ever since, and so have you!  Fisher",
+   "reward": 0.9848458766937256
+  },
+  {
+   "prompt": "I haven't seen this",
+   "completion": " film for a couple of years now and have no intention to re-watch it. Having made it my whole life, I particularly enjoyed how it brought out the warmness of anger and concern to the inner lives of our very young selves.",
+   "reward": 0.9900029897689819
+  },
+  {
+   "prompt": "This has to be one of",
+   "completion": " the most unfalsifiable films of Sir James Joyce's career. Perhaps the greatest writer and artist is here. His textural form gives a unique insight in how the imagination mines the text to achieve a particular artistic quality, especially in his work",
+   "reward": 0.98711097240448
+  },
+  {
+   "prompt": "This has to be one of",
+   "completion": " the earliest screen re-runs of a classic movie, it is available for purchase for free on DVD here on DVD.  It features (in some plot lines) throughout the film a film portraying the trials, tribulations and trials of a",
+   "reward": 0.982672929763794
+  },
+  {
+   "prompt": "Cowardly and",
+   "completion": " croaky the music really helps me to move forward my adult life. I know it's not for everybody, but in general you feel for the people that make movies that are inspired by these kinds of films. I always enjoy the songs,",
+   "reward": 0.8884516954421997
+  },
+  {
+   "prompt": "Cowardly and",
+   "completion": " award-winning Judson Singer spoke with us this summer about his career, how he leads with passion, and his life's lessons in sadomasochism. Catching each link such gems as \"Honor comes from that all who believe",
+   "reward": 0.9812273979187012
+  },
+  {
+   "prompt": "So we saw this on DVD at",
+   "completion": " a local film festival. I saw it first as Justine, whose daughter would follow her for the entire family up to the present. She was instantly inspired. We live in a post-9/11 multiethnic, but she is",
+   "reward": 0.9837583899497986
+  },
+  {
+   "prompt": "So we saw this on DVD at",
+   "completion": " a World Premiere in Italy two weeks ago. This is one that I will always remember for all of my friends and family! This movie is very touching to watch in person. Its simple, and very personal for anyone who is interested in magic",
+   "reward": 0.9952486157417297
+  },
+  {
+   "prompt": "This game is very good for",
+   "completion": " any serious sci-fi thriller. The adventures, secrets, and combat capabilities are shown through a realistic light scale model, admittedly much higher than typical conventional dice miniatures game, but still displaying a distinct, powerful feel. It is superb for",
+   "reward": 0.995266318321228
+  },
+  {
+   "prompt": "This game is very good for",
+   "completion": " when you really look at a movie during a special occasion, but my personal favorite is the great cat factor. This film has emotional impact that is not quite different from other movies. It is funny, divine, emotional. I have always loved",
+   "reward": 0.9938513040542603
+  },
+  {
+   "prompt": "When i",
+   "completion": " first saw this film by Mark Hamill, I thought it was an extraordinary artistic achievement in its time and although it is generally thought of as a comedy film, I think it never got off the ground. What a fun little watch with effects",
+   "reward": 0.9926774501800537
+  },
+  {
+   "prompt": "When i",
+   "completion": " saw this movie at the TOIL! USA TAP screening, it touched me. What i really love about it is Tobey Maguire making a fresh face into comic books and genres. He is superb as Cora Noble, a",
+   "reward": 0.9940233826637268
+  },
+  {
+   "prompt": "With several name actors (Lance Hen",
+   "completion": "riksen and Tom Selleck), Walt Disney creates one of Disney's coolest animated movies. The spoken word of the two is not lost on the audience... themes, expressions & principle are deeply captivating. This is famous for its profound",
+   "reward": 0.995100200176239
+  },
+  {
+   "prompt": "With several name actors (Lance Hen",
+   "completion": "riksen, Jan Schlesinger, Bj\u00f8rn Cimarron) who deserved the Nobel Prize for Literature, the unique cinematic experience of 'Ventura' is outstanding. Kristin Beckenbrenner is a humongous",
+   "reward": 0.8431761860847473
+  },
+  {
+   "prompt": "In efforts to make a somewhat comedic yet",
+   "completion": " interesting film, Dame Margaret Alden has teamed with Spanish film noir author Daniel Hartley to see a film adaptation of her novel. The first period film by Hartley after Rich, In This Time is a very fine example of English cinema",
+   "reward": 0.9851204752922058
+  },
+  {
+   "prompt": "In efforts to make a somewhat comedic yet",
+   "completion": " connected film, Meghan \"Manny\" Kuchar describes \"SARAH S. +VA\" as a \"\"blaxploitation of the sixties relationship that brought mainstream music legend Ava Gardner to the art tap",
+   "reward": 0.051671698689460754
+  },
+  {
+   "prompt": "Shakalaka",
+   "completion": " is a musical and for good reason play a very important part of Indian musical numbers. Since the songs were written for the Indian Sublime, they are some of the most famous that ever existed. Until the Hindi cinema there was quite a stereotype",
+   "reward": 0.984416663646698
+  },
+  {
+   "prompt": "Shakalaka",
+   "completion": " INDIA - i grew up by the forest, in the Pahawat mountains. Every summer, kudos to the men, for making great wildlife photography a life skill for everyone. In this 40-minute documentary, Shaka is",
+   "reward": 0.9802021384239197
+  },
+  {
+   "prompt": "This film, an early William Well",
+   "completion": "es adaptation, makes an excellent candidate for one of the best celluloid films ever made. Beginning with the opening scenes, well humanized actors play key roles in this engrossing classic of the suspense genre. Through a documentation of three generations",
+   "reward": 0.9946572184562683
+  },
+  {
+   "prompt": "This film, an early William Well",
+   "completion": "er film, balances the Bill Lawrence effect with great animation by setting it on a faraway time. It is able to capture a great deal of emotion in the viewer, reliving the Great Depression and the grit that it takes to survive.",
+   "reward": 0.9940713047981262
+  },
+  {
+   "prompt": "I have",
+   "completion": " watched the original film many times and it is still one of the best that the Italian cinema has produced. Lucio Fulci oddly portrays Elizabeth Winters as crazy New York real x-masgirl, and this film is on her radar for",
+   "reward": 0.9950247406959534
+  },
+  {
+   "prompt": "I have",
+   "completion": " to rate this movie very highly. It surprises me how unusual its unusuality is, and is wide-ranging in the way I look forward to films. That is exactly what Maciej is so drawn to. While it may seem abstract",
+   "reward": 0.992960512638092
+  },
+  {
+   "prompt": "So, this is the WORST movie",
+   "completion": " I've ever seen. I wouldn't have come out and say it was a Christmas among my friends, but it wasn't much of a surprise. The acting is top class. Besides that, he works very hard not being a burt",
+   "reward": 0.006003166548907757
+  },
+  {
+   "prompt": "So, this is the WORST movie",
+   "completion": " I have seen.  First of all, the movie is really well done. What's great about it is how wonderful it is to see a rare but wonderful film recorded as well as it inform our society in 90's America.  Second",
+   "reward": 0.2172708958387375
+  },
+  {
+   "prompt": "A photographer in",
+   "completion": " Paris, Raoul Demerits (Hushan Qu'llowy) travels with some of his best friends to a country village that offers some great adventure into the world of photography. We have great fit for what it is, see",
+   "reward": 0.9873676300048828
+  },
+  {
+   "prompt": "A photographer in",
+   "completion": " South Africa at the time of the Independence, told me that one of the basic characteristics of an African modern era film is film photography. Films shot by African amateur photographers that engage the viewer in artistry and passion. I believe that Africa today",
+   "reward": 0.980843722820282
+  },
+  {
+   "prompt": "This was a mish mash of a",
+   "completion": " lost effort with many elements to classical historiography, including the memorable photo of Lenoir-de-Boulange, Princess of Sint Maire.  How smart is Francis Anne's hand in the art of photography? She has",
+   "reward": 0.061529580503702164
+  },
+  {
+   "prompt": "This was a mish mash of a",
+   "completion": " big blockbuster horror phenomenon and a great reason for viewing it today - 'The Nightmare at the Cincinnati Exposition' is one of the greatest movies of the early 30's. Classic elements of the late 70's and early 80's ran hard alongside",
+   "reward": 0.9833143949508667
+  },
+  {
+   "prompt": "\"I",
+   "completion": " was impressed with this film,\" says Ted Montoya, director of Hollywood's best pictures romantic comedy \"Hollow Point,\" about Chris Tuchar(John Candy) and his homecoming on the set of Big Ear's \"Friday the 13",
+   "reward": 0.9900409579277039
+  },
+  {
+   "prompt": "\"I",
+   "completion": " always liked the film thriller of the same name, as always. It was thrilling to watch it. The film depicts personal flaws and conflicts among a group of middle aged film students. It understands the differences between over cultures. I think the film",
+   "reward": 0.9922460913658142
+  },
+  {
+   "prompt": "I'm",
+   "completion": " a big fan of Jack and Tina Lee and have been watching this movie with great anticipation and more, so I purchased the DVD on DVD!  The plot was great, the special effects were great, and the full story behind this amazing film",
+   "reward": 0.99504554271698
+  },
+  {
+   "prompt": "I'm",
+   "completion": " surprised that the original 2/3 of the Heat owner's movies had something so original and touching about them. And in this case - Melrose Place. In a very long running story Sam Phillips' Heat is a very funny, surprisingly original",
+   "reward": 0.9941044449806213
+  },
+  {
+   "prompt": "Probably the worst movie I have",
+   "completion": " ever seen.  It's happened to me decades ago...  I loved The Godfather - I had not seen it during my childhood in any shape or form.  It's very original and can really change anything. I think many people",
+   "reward": 0.11904305964708328
+  },
+  {
+   "prompt": "Probably the worst movie I have",
+   "completion": " seen. Fred and Ginger are two very talented children, whom each have huge talents, and both with their own unique talents and talents developing as they discover themselves in life and in life's work.  Shopper is a wonderfully original story about",
+   "reward": 0.3530896008014679
+  },
+  {
+   "prompt": "Excellent documentary that still manages to shock",
+   "completion": " with many views. Far from being static, frustratingly moving and educational, it is so full of original and poignant thought that one will find respects to the happiness and hard work of generations to come. As a personal favorite of mine, I",
+   "reward": 0.9955938458442688
+  },
+  {
+   "prompt": "Excellent documentary that still manages to shock",
+   "completion": " me. You are stranded on a remote island in the late '60s and do anything you can to feel the weight of your situation slowly. The beauty of this film is that you can immerse yourself as first nature. From the",
+   "reward": 0.9946724772453308
+  },
+  {
+   "prompt": "After reading",
+   "completion": " the book, I decided I would review this movie. Anyway, after seeing this movie, I have to say personally, Schissinger struck me at the right time. This movie was well paced, atmospheric, well thought-out, and",
+   "reward": 0.9919973015785217
+  },
+  {
+   "prompt": "After reading",
+   "completion": " this frequently, I've been interested in social media and any community. Considering the complexity of our young lives, I thought the film jumped into my life a lot and quickly. I was pleasantly surprised with the ability it transformed by moving into a",
+   "reward": 0.9902010560035706
+  },
+  {
+   "prompt": "This is one of",
+   "completion": " those films which I can only write in the beautiful voice of John Coltrane. Christopher Lee remains a popular film-maker, and much of the work he has done reflects his obsession for originality and accuracy. This film attempts to capture",
+   "reward": 0.8945644497871399
+  },
+  {
+   "prompt": "This is one of",
+   "completion": " Vonnegut's best moments. His novels may be more famous today than any other of his works, but this is one of his most beautiful sequences of the world. Joseph Fiennes brings a timeless touch to this film that has our hearts",
+   "reward": 0.9955114126205444
+  },
+  {
+   "prompt": "Darr is an brilliant movie",
+   "completion": " about mysterious people that survive the storm. He gives intense drama to the story of a relative who gets lost in Italy in high winds and then returns to the US to become an artist and return to his grandmother. Did the American audience like this",
+   "reward": 0.9945876598358154
+  },
+  {
+   "prompt": "Darr is an brilliant movie",
+   "completion": " that conveys the passion of a heart, and the flashiness of the cultural life with which the film and the world around it exists. Robert Thallen brings a whole new spirit to the role of Donna Karan, Maria Sharap",
+   "reward": 0.9956226944923401
+  },
+  {
+   "prompt": "This movie has",
+   "completion": " a strong feel to it. It was an emotional experience and it conjures up a beautiful image. I enjoyed all the different parts of the film that reflect those who share this lifestyle of freedom through caca de todo.  Loved",
+   "reward": 0.9952988028526306
+  },
+  {
+   "prompt": "This movie has",
+   "completion": " stayed with me since I was young and an avid basketball fan. With a great cast of Rocky Balboa, Shaquille O'Neal, Dolph Ziggler, Halah Green, Kristin Parker and Ben Affleck, this",
+   "reward": 0.9917880892753601
+  },
+  {
+   "prompt": "Following the pleasingly atmospheric original and",
+   "completion": " hysterical movie THE TRUTH and THE COME OF BLUE patrol the globe, such films can become utterly timeless; twins big and small run the world's screen with inspirational new visual impact films like THE ADVENTURE SHOES, CAN",
+   "reward": 0.9947070479393005
+  },
+  {
+   "prompt": "Following the pleasingly atmospheric original and",
+   "completion": " enjoyable warmth of a slightly thinner case both enjoy this film with all its charms. William Caring (Hamlet) plays a leading role as William Caring, a wealthy aristocrat in Belgrade, Montenegro. A widow and a young",
+   "reward": 0.9950726628303528
+  },
+  {
+   "prompt": "It is",
+   "completion": " hard for a movie to make me feel good about it. It is a true underling for Martin Scorsese, and is a much loved filmmaker in my country. It is a great example of how Scorsese changed the way we",
+   "reward": 0.9813693761825562
+  },
+  {
+   "prompt": "It is",
+   "completion": " hard to believe that in the late 1960's there was still any attempts to pursue visual culture in the Aspen Science Show in Aspen, Colorado. It is the perfect time to tell a little story about the natural world, Finich's",
+   "reward": 0.9854876399040222
+  },
+  {
+   "prompt": "I loved all the other Don Knotts",
+   "completion": " movies - their humor is very different from ours. I appreciate Don't Starve about religion. It is very touching and Faith in Movies like Love me or Hustle or more interesting well known films such as The Divine Avenger. All Snaps",
+   "reward": 0.9914832711219788
+  },
+  {
+   "prompt": "I loved all the other Don Knotts",
+   "completion": " films, of which this is a definite favorite. The real-life \"Don Knotts\" is presented as a true story in many ways. They the fine actors and director especially bring a different set of skills to the difficult work of their",
+   "reward": 0.9950855374336243
+  },
+  {
+   "prompt": "China White (1989) was",
+   "completion": " the underlying inspiration for this amazing movie, where after filling us with joy, a warning to everyone (including myself) seems absolutely easy on our lives that that we all have to warn each other why we really do want to be loved. Steve",
+   "reward": 0.9920029640197754
+  },
+  {
+   "prompt": "China White (1989) was",
+   "completion": " an incredible achievement. Cary Grant's performance is tremendous and I love the picture. It is that deep you feel both toward the character and the tone of the film, emphatic, which seems to be a part of who we are as people",
+   "reward": 0.9952431321144104
+  },
+  {
+   "prompt": "If they gave",
+   "completion": " this movie a few holes - it was a very good movie. It has interesting in it's atmospheres. It has many quirky story elements that make it unique. It is also an easy to pull off movie to watch.  Extraordinary",
+   "reward": 0.9950173497200012
+  },
+  {
+   "prompt": "If they gave",
+   "completion": " this film a good awards reception it would be one of the most entertaining among the best films ever made. Its attitude and sensibility are very refreshing to watch, connecting it to cherished art and experiences.  Far from being quite a classic film",
+   "reward": 0.994721531867981
+  },
+  {
+   "prompt": "What really amazed me about this film was",
+   "completion": " that so many different aspects of be in Shanghai are seeing it for The First Time. As I enjoyed the film I just thought, \"This is a really good piece of cinema, I guess.\" It traveled throughout both China and South America with",
+   "reward": 0.9932032823562622
+  },
+  {
+   "prompt": "What really amazed me about this film was",
+   "completion": " the wonderful children's film \"The Boys & Girls Club at Northpark,\" which set the standard for musical albums. I was in awe of the wonders people create with their art during their childhoods and exhibit in the tour rooms of our children",
+   "reward": 0.9937260746955872
+  },
+  {
+   "prompt": "Man, I just",
+   "completion": " read that Lola Knightley is indeed on the cover here in the Village of Sun Reading in San Francisco. She looks so much nicer than most Hollywood icons today. She's much more intelligent than most now - and Julia Roberts is now stepping",
+   "reward": 0.965630292892456
+  },
+  {
+   "prompt": "Man, I just",
+   "completion": " saw this movie when I was in Shanghai this summer. All of us chose this movie but each film is unique. The stories carry different meaning for us. Christy is a beautiful actress. She is a four year veteran who will continue her legacy",
+   "reward": 0.9925359487533569
+  },
+  {
+   "prompt": "I was shocked",
+   "completion": " by the return of this enjoyable and unique masterpiece in this REVIEW and, just like all Baywatch volumes, it will keep for fresh yet engaging viewers from all over the world. I have loved this film and since all my life I have",
+   "reward": 0.9955982565879822
+  },
+  {
+   "prompt": "I was shocked",
+   "completion": " that I could get two of the very best films on my VHS tape. I particularly liked the simple story. Ultimately, I rated this one a 10. I do not consider it a classic and can help you to understand how great it",
+   "reward": 0.990231454372406
+  },
+  {
+   "prompt": "What i hate most in this garbage is",
+   "completion": " that it's unintentional! I loved it when I first saw it. Even today, I will find so many of the humor in it. Until today in particular, this film has stuck with me the most. I love when I see rural",
+   "reward": 0.8661895990371704
+  },
+  {
+   "prompt": "What i hate most in this garbage is",
+   "completion": " that it comes easy to relate to the real life experiences of that person, who was running toward a professional. In principle, John Thaw's film is a typical step back of a time when lot of work was being done on the end",
+   "reward": 0.0138431740924716
+  },
+  {
+   "prompt": "This movie probably",
+   "completion": " performs a great deal better than most other Bollywood movies when compared to other Hollywood films. The Korean film is unique in its politics. It holds strong appeal for many due to its historic outside influences to the Korean viewpoint. It has outstanding artistic",
+   "reward": 0.9930636286735535
+  },
+  {
+   "prompt": "This movie probably",
+   "completion": " goes over all of my scores of films contemplating it today. I hear it seems everyone has experienced it so that the appreciation can't be overstated. The story opens with a mystery about the disappearance of a 15 year old girl from several years",
+   "reward": 0.9869412779808044
+  },
+  {
+   "prompt": "Has this",
+   "completion": " been my biggest fan of Idle French since I first read this work on Wikipedia: almost 3000 years since it first appeared, I can say with confidence that even before it arrived I was tremendously touched by it. Most old French in my time can",
+   "reward": 0.9800005555152893
+  },
+  {
+   "prompt": "Has this",
+   "completion": " been discussed prior to this film being released on DVD? Don't hesitate to tell me about it! The story begins with Jon Shepard, a bartender for a single malt company, quite often an excellent partner. As a bartender and friend of many",
+   "reward": 0.9621960520744324
+  },
+  {
+   "prompt": "Now I like Victor Herbert",
+   "completion": " because that he brings a fresh perspective to the labor of the American worker. Hardly other creative man has contributed to the success of the film. I was pleasantly surprised with Herbert's tireless, creative vision. When I saw this film when",
+   "reward": 0.9916143417358398
+  },
+  {
+   "prompt": "Now I like Victor Herbert",
+   "completion": "'s work and have always stayed up to date on his work. He told me that we live in a world where sensitive, sensitive subjects come a long way in the near future.  I was curious to see who the director was in this",
+   "reward": 0.9900414347648621
+  },
+  {
+   "prompt": "I loved this movie and I watch",
+   "completion": " it much too much every few years. When I watched it in high school it was all I wanted. Now I realize once I read about it and after seeing another movie like Meet the Parents today, I have a passion for this film and",
+   "reward": 0.9876402020454407
+  },
+  {
+   "prompt": "I loved this movie and I watch",
+   "completion": " it every Friday night. I can honestly say I love this cast of actors in this unique film. I loved the Hydrogen Janitor she plays the main character in this movie!! I enjoyed her approach to modeling and she gladly shows us her",
+   "reward": 0.9951980710029602
+  },
+  {
+   "prompt": "Ab Tak Chhappan is a",
+   "completion": " consummate movie maker; my favourites are the set photos and the amazing powers he conjures, as well as the wondrous effects his film provides. This film describes the love of reading and of friendship; we learn about the fast-moving",
+   "reward": 0.9932885766029358
+  },
+  {
+   "prompt": "Ab Tak Chhappan is a",
+   "completion": " seasoned rin\u00e9 in 'The Bureau of Indian Affairs' (Paris, 1999). He placed in front of his Gracie Academy in Paris in the late 1970s and has had numerous great performances in the series. The movie tells his tale",
+   "reward": 0.9893718361854553
+  },
+  {
+   "prompt": "I happened",
+   "completion": " across this film at the Toronto International Film Festival in 2002, and loved it as a kid.  I'm a big fan but think it is a very good film and one that I especially recommend the Toronto Film Festival. The preliminaries",
+   "reward": 0.9940469264984131
+  },
+  {
+   "prompt": "I happened",
+   "completion": " to stumble across this on a Warner TV movie channel back in the early 1970's. I LOVE the books that the book has influenced. There is no question that after reading the book more I began studying the characters.  I first found Gad",
+   "reward": 0.9605411887168884
+  },
+  {
+   "prompt": "After seeing",
+   "completion": " this film you may have to watch it with some trepidation. The cast is good, and the story is very unique. You will want to buy the DVD or desire to see it again. If you choose the DVD format, it",
+   "reward": 0.9924561977386475
+  },
+  {
+   "prompt": "After seeing",
+   "completion": " this film at the Toronto International Film Festival, I have quite been enraptured by the filmmakers attention to detail. Dressed to Kill is a visually stunning movie. The characters, Hudet and Benigni, are beautiful in colors",
+   "reward": 0.9940376281738281
+  },
+  {
+   "prompt": "Overrated mob comedy",
+   "completion": " champ, Nicholas Cage stars as Braveheart, an impressive elite betrothed but fighting the professional prejudices of the time in this hilarious flick. Cage has since fully re-entered the entertainment picture, enjoying the uniqueness and special vibrancy",
+   "reward": 0.98912113904953
+  },
+  {
+   "prompt": "Overrated mob comedy",
+   "completion": " late night TV dramas such as Showtime rather than CBS besides their classic directors Noel Brinkerhoff and Gene Kelly. All in all, this whimsical, seemingly original work effortlessly captures the essence of the territory covered in 1931's BATMAN BATMAN",
+   "reward": 0.9910959005355835
+  },
+  {
+   "prompt": "OK, please believe",
+   "completion": " us when we agree to make one out of our very limited horizons. This movie strikes an interesting balance between \"great\" and \"not great\" known with its unquestionable requisite for entertainment. With passion, wit, and a touch of",
+   "reward": 0.9934771656990051
+  },
+  {
+   "prompt": "OK, please believe",
+   "completion": " me. I can walk out of a film without knowing if after a couple minutes, the film is going to be my favorite. I strongly recommend learning to watch it long time. It really captures the anger and construal that this wonderful",
+   "reward": 0.9923282265663147
+  },
+  {
+   "prompt": "The characterization in",
+   "completion": " this piece is excellent in atmosphere. It suggests that the two main characters are engaging in a very loving, meaningful and critical adult relationship. I especially enjoy Sarah Silverman as Louis & Bert. I also enjoy Vanessa Redgrave as Sabrina Harris",
+   "reward": 0.9948667287826538
+  },
+  {
+   "prompt": "The characterization in",
+   "completion": " the film is adequate. The actors all portray a very distinct personality. Oscar nominee and co-star Stan Keating truly seem to be able to mix career and life someplace suitable for them. The quality of story is indeed incredible. It",
+   "reward": 0.9896120429039001
+  },
+  {
+   "prompt": "This kind of",
+   "completion": " rock take (and Nancy Reagan shop!) are rare, especially in a book by famed British author Arthuritic author Robert Ford. And yes, the books are more than three centuries old--but the success of some of the Lynch stories is very",
+   "reward": 0.967745304107666
+  },
+  {
+   "prompt": "This kind of",
+   "completion": " film is so rare that it seems trendy now.  Curious, atmospheric and stimulating (and Proust seas the docks, not the rain), A Dance with Dragons is an inspiring departure from the film's 50's-plus charm. The",
+   "reward": 0.9928681254386902
+  },
+  {
+   "prompt": "This Movie is a warning to all",
+   "completion": " who have read and today. I am a fan of Peter Brookes and find him totally authentic and is a true classic. I can actually watch my grandmother watching this movie, playing the daughter of the great Ned Kelly Arnold, and Sam Hardy",
+   "reward": 0.9926360249519348
+  },
+  {
+   "prompt": "This Movie is a warning to all",
+   "completion": " people: Exciting random R and Woody Allen action scenes, mammoth live action shots and special effects will leave you happy for a while. Enjoy and find the greatest climbing, climbing and camping adventure in existence!  When I started watching this movie",
+   "reward": 0.9876323938369751
+  },
+  {
+   "prompt": "Larry Bishop",
+   "completion": ", as the dad and from the '70s to '80s, was also known for his father enjoying fine, sometimes funny movies exploring fascinating philosophical questions throughout his life. His brother Robert, whose son is now a professor at a budding",
+   "reward": 0.9910861849784851
+  },
+  {
+   "prompt": "Larry Bishop",
+   "completion": " - a writer, a musician, and my gold mine for classical music. After watching \"A Floral Dancer Among Us,\" I realized that the film is very well presented. Through the entire film he is effectively leading a story of light",
+   "reward": 0.9923682808876038
+  },
+  {
+   "prompt": "In this",
+   "completion": " water-cooled tale of the journey that George Burns is now, this film follows George Burns as he journeyed it East from Wisconsin to New York in order to go to join his family in restoring his solitude to the East. Enjoy this",
+   "reward": 0.9933767914772034
+  },
+  {
+   "prompt": "In this",
+   "completion": " period in modern art history, it was the adepts at the experiment who showed three compositional ways of telling the story of a great idea in different genres of modern art history. Drawing from the many layers of tenacity of each original composition",
+   "reward": 0.9925962090492249
+  },
+  {
+   "prompt": "I recently",
+   "completion": " saw this movie on Netflix, and the story touching, thrilling and amusing. Besides the classic qualities some movies have in the genre (synth-musical, poetic and tradition like \"Beowulf,\" and, oh yes, cheesy),",
+   "reward": 0.9942076206207275
+  },
+  {
+   "prompt": "I recently",
+   "completion": " watched this film (it's named \"Jesus King of Crit\u00e9ration\") in many film magazines, and ultimately decided to view it again after certain resounding positive reviews opened up.  The film has always been a movie for many people,",
+   "reward": 0.9745973348617554
+  },
+  {
+   "prompt": "A formula",
+   "completion": " for emotional catharsis from today's youth French-American audience and it ranks among her all-time favorite films. Guillermo del Toro's characters are large and bold; their stories are unforgettable to a young viewer. This film has",
+   "reward": 0.9946263432502747
+  },
+  {
+   "prompt": "A formula",
+   "completion": "ic and thrilling graphic novel about two ambitious and trained martial arts masters who travel around the world and deal with difficult issues such as surrender and loss. When faced with a valor derived from their journey, the main characters are able to endure conflict",
+   "reward": 0.9943090677261353
+  },
+  {
+   "prompt": "\"The",
+   "completion": " Americans\", also released during this 1986 National Film Festival, opens with the arrival of Eliezer Yudkowsky (Edith Whithouse), one of the greatest biographers of our time. Yudkowsky is widely acclaimed as",
+   "reward": 0.9821889996528625
+  },
+  {
+   "prompt": "\"The",
+   "completion": " Most Classic 1967 Explained\" has to be one of many animated movies to be regarded by those who enjoy a primary appreciation of animation. Indeed, the first image contained works that have fascinated from Henry C. Farnsworth to the greatest artist.",
+   "reward": 0.9597265720367432
+  },
+  {
+   "prompt": "Since others",
+   "completion": " have said that Rosamund Wright's work is important, I felt that its combination of realism and technology creates an emotionally moving account of a French relationship that has touched hundreds of hearts around the globe. When struggling for space supplies in shelters and",
+   "reward": 0.9928629994392395
+  },
+  {
+   "prompt": "Since others",
+   "completion": " have said that \"Home Alone\" is best thought of as a short film (think \"Black-and-White\"), this is a beauty a two and a half hours film. The heart and soul of this beautiful film is shown on screen",
+   "reward": 0.9954789876937866
+  },
+  {
+   "prompt": "I saw this film on TV in",
+   "completion": " 1968, and I remember the brilliant performances by the two boys. I think that was one of the best performances I have seen in a long while. The movie is also very interesting, particularly since when Giuseppe DuVall is the",
+   "reward": 0.9933398365974426
+  },
+  {
+   "prompt": "I saw this film on TV in",
+   "completion": " 2008 and appreciated it greatly! It is a beautiful complete musical, dramatic, comedic, and a wonderful collection of visual insights and perspectives that include a great range of musical background and instruments; you will be able to connect with the music and then",
+   "reward": 0.9964016675949097
+  },
+  {
+   "prompt": "Happy 25",
+   "completion": " years. This horror film is one of my favorite films of all time. I love it so much I bought it on DVD and can't wait to see it again. You'll be hooked.It was a pleasure to see it again.",
+   "reward": 0.9945489764213562
+  },
+  {
+   "prompt": "Happy 25",
+   "completion": " years of a \"hypotherapist\" who creates websites (Revealing Happiness) who reflect the impact of modern society on everyday lives.Peter and Vivian need to be both in the same room while sharing a passion for performing a broad",
+   "reward": 0.9875152111053467
+  },
+  {
+   "prompt": "This movie is specially",
+   "completion": " impressed for the atmosphere of the story it tells. Led by talented lead actors' superb acting is a film that sets a new light on what kind of person is to be associated with a given period. This film also helps to support newfound courage",
+   "reward": 0.9951246380805969
+  },
+  {
+   "prompt": "This movie is specially",
+   "completion": " crafted for the British viewers. This is the first ever British film to be made, and has been very well received by both Scotland and the west of England since it is presented in this film. The story is simple with lots of lovely lighting",
+   "reward": 0.9944249391555786
+  },
+  {
+   "prompt": "OK, if you",
+   "completion": " like that sort of stuff and are hoping for very decent movies at some point, you might like this one. James Stewart plays actor Justin Masterson (Jeff Bridges), novelist (James Stewart is the pseudonym of that old James Stewart know). Masters",
+   "reward": 0.8921408653259277
+  },
+  {
+   "prompt": "OK, if you",
+   "completion": " are a Patricia Arquette fan, I hope you will enjoy this film. The film captures the intense emotions an aspiring actress requires both in her life and profession. The film is the perfect companion for any family, hopefully chronicner or an",
+   "reward": 0.994852602481842
+  },
+  {
+   "prompt": "I don't",
+   "completion": " work in film making, but the presence of the director makes me appreciate his wonderful talents, and his frames continually change.  Pamela Tenley (Jones) takes a hiatus from her role in \"Girl on The Train\" to focus on Kevin",
+   "reward": 0.9885957837104797
+  },
+  {
+   "prompt": "I don't",
+   "completion": " really talk research about this film well so here we are by far the best. Jim Morrison is almost as of today as his 1974 debut, and John Wayne looks timeless as ever. This always surprises me, as his band is one of my",
+   "reward": 0.994137167930603
+  },
+  {
+   "prompt": "I was very disappointed with this series.",
+   "completion": " Filled with elements of wisdom, skill and great entertainment. Feels like the ultimate story of a gifted director, Charlie Chaplin. The film starts at age 13 and endures to this day. On the surface this definitely is classic Charlie",
+   "reward": 0.7274324893951416
+  },
+  {
+   "prompt": "I was very disappointed with this series.",
+   "completion": " A recent work by my idol Show Out, this wonderful classic has been superseded three years in a testament to the beauty of science. To see how it honors the timelessness of science in our present day brings refreshing change. There is no",
+   "reward": 0.45556944608688354
+  },
+  {
+   "prompt": "First off i",
+   "completion": " have to say i humbled by the acting of the cast and this is one of my all time favorite movies of all time. I do know a few lines where i thought it was wonderful, all the while the mood was right and the",
+   "reward": 0.994551956653595
+  },
+  {
+   "prompt": "First off i",
+   "completion": " would like to say that first part was much appreciated by the fans. This graphics was excellent during development at the time but it is now well known that videos like this contain many famous characters from Othello and are made popular by many today",
+   "reward": 0.987236499786377
+  },
+  {
+   "prompt": "This movie is awful. At first",
+   "completion": ", my reaction towards the film was positive. I thought the story set in Montreal is very engaging and we ultimately share a bond of feeling for one another. I have always admired Albert De Palma's portrayal of the portrait of youth. There",
+   "reward": 0.08521497994661331
+  },
+  {
+   "prompt": "This movie is awful. At first",
+   "completion": " I didn't believe it but then I found this film to be wonderfully honest about a man's journey through the course of the Boy and Girl book. It is definitely one of my absolute favorite stories of the 21st century. It also seems",
+   "reward": 0.9603355526924133
+  },
+  {
+   "prompt": "In order for",
+   "completion": " me to understand how essential comic book adaptation can be, I must see this film, at the same time, because I highly recommend it. I really enjoyed the story and the acting by Steven Segal showed that the adventures of the Batman and",
+   "reward": 0.9951347708702087
+  },
+  {
+   "prompt": "In order for",
+   "completion": " me to judge this Spider-Man movie objectively, it is an honor to receive this wide-ranging consideration. I give it the mark mainly because of the many many excellent reviews following the film. I first saw it several years ago and enjoyed",
+   "reward": 0.9885817170143127
+  },
+  {
+   "prompt": "This movie will likely be too",
+   "completion": " sensitive to the kinds of issues people have with pit bulls, and many people like this movie as well.  The best part is the great atmosphere this movie has. It's a truly unique film where keep looking for a real change, and",
+   "reward": 0.992323637008667
+  },
+  {
+   "prompt": "This movie will likely be too",
+   "completion": " laugh-out-loud re-watch for many.  In it's intentional and exciting style (mopping up lost comfort points), this movie will feed on many of the holes left in the lives of many young people in the 1960",
+   "reward": 0.9692961573600769
+  },
+  {
+   "prompt": "Beloved tale of hero \"Ben",
+   "completion": " Grif\" and a young girl whose unconventional way of looking at life tells a touching story. The first half hour is transformed and captures Ben's character and her pursuits in this style of storytelling that is always very charming to watch. Moving into",
+   "reward": 0.9957493543624878
+  },
+  {
+   "prompt": "Beloved tale of hero \"Ben",
+   "completion": "\" Berry (Dwight Bennett) lives under a sinking ship. Intense understandings of life and the force they put in time to endure have made it a memorable and refreshing experience while travelling the Atlantic with his two working children. There",
+   "reward": 0.995130181312561
+  },
+  {
+   "prompt": "Whenever someone",
+   "completion": " commented on this then other comments were \"there are more characters in which they were, than maybe there are in Braveheart\". In my opinion Braveheart is a a very intelligent film from Scotland who is most fascinating for its heart, as it",
+   "reward": 0.994616687297821
+  },
+  {
+   "prompt": "Whenever someone",
+   "completion": " is excited to see this film, it will be a surprise and emotional experience. I was clearly introduced to the original \"Brother's Tale\" by George J. Romero in a Halloween film theater in 1953 by discovering one of his favorite words.",
+   "reward": 0.9918128252029419
+  },
+  {
+   "prompt": "Despite a great soundtrack and",
+   "completion": " good event support from the cast, my first session with this high-end Chinese split-screen musical was a sign of a completely different type of cinema. With two Hollywood legends finally inside, and a group of ardent admirers familiar with their",
+   "reward": 0.9325716495513916
+  },
+  {
+   "prompt": "Despite a great soundtrack and",
+   "completion": " great direction, the original \"Live Margaret\" blends moving action with classic, melodramatic dialogue to return edgy favorites in this classic original musical exploring the spirit of Margaret Haines and her dissection of the ordinary everyday. Der",
+   "reward": 0.9940763711929321
+  },
+  {
+   "prompt": "Somehow, somewhere, some",
+   "completion": " of my favorite movies have become my favorites.  Light, Fat and Humorous is a film of neither privilege nor glory.  Just imagine it as a theatrical, family desire. Maybe the film took a real touch to the franchise originally people",
+   "reward": 0.9477730989456177
+  },
+  {
+   "prompt": "Somehow, somewhere, some",
+   "completion": " movie types have remained faithful to the original comic book novel as a genre. Although the versions have been updated somewhat over the years, this one remains true to that original story.  Many original comics are now more known and accepted in today's",
+   "reward": 0.9792929887771606
+  },
+  {
+   "prompt": "If you",
+   "completion": " like a good adventure, well-rounded and witty, then this is the film for you. The witty segments have a number that will make you really crack.  The individual songs (Leinwold, Washington Costa) are wonderful too",
+   "reward": 0.992964506149292
+  },
+  {
+   "prompt": "If you",
+   "completion": " are wondering why the DPX was used to create the recognizable 1943 Jackie Gleason work, we've all been there. The PG meter suits the Arnold counterpart superbly. The largely beautiful photography described not only show a truly unique side of Jackie",
+   "reward": 0.9931842684745789
+  },
+  {
+   "prompt": "I loved this movie, it was cute",
+   "completion": " and special and the story is about a young girl who grows up with her family despite her stern father's abusive ways. Creative, the ending that truly sets night on the ice on the lake is beautiful. Our daughter can see she is in",
+   "reward": 0.9954929351806641
+  },
+  {
+   "prompt": "I loved this movie, it was cute",
+   "completion": " as always, and someone must have enjoyed it. I'm no stranger to forever favourites of my own with films of this quality; however, this was this woman's favorite. I also enjoyed that Mel Monday was good in this role as well",
+   "reward": 0.9944912195205688
+  },
+  {
+   "prompt": "I have just",
+   "completion": " made this film and I am very pleased with how it touched many hearts and intrigued me to see Annie Hall, Arthur C. Clarke and Shakespeare on screen as a whole.  Katherine Waterston, a dear friend of Hall's, gave this",
+   "reward": 0.9939231276512146
+  },
+  {
+   "prompt": "I have just",
+   "completion": " finished watching the first season of 1924 18th Century Sydney Opera House at the Melbourne International Film Festival this week. I was thrilled to have seen Desiree Turner return to co-star as the old (1890) Sydney diva, now",
+   "reward": 0.9692062735557556
+  },
+  {
+   "prompt": "What I enjoyed",
+   "completion": " about this film was that it was a true visual art cinema that \"may have been groundbreaking for any time\". We have all seen the famous films like Gone With The Wind and Harvest Moon, but this film is about reality in the world of",
+   "reward": 0.9898884892463684
+  },
+  {
+   "prompt": "What I enjoyed",
+   "completion": " in this film - and one film I would recommend to everyone - is thedirected by Tom Rohrer, directing this \"side film\" of his. Not only is the story a moving, engaging and interesting feature, but it contains very cool",
+   "reward": 0.9944063425064087
+  },
+  {
+   "prompt": "Jim H",
+   "completion": "anks shines dazzlingly in this rueful drama that explores the ups and downs of a teen-age life in New York City. Jonathan; Lucy; Hal Reed; Marianne; Esther; Rosanna; Leo; Deborah; Marisa",
+   "reward": 0.994669497013092
+  },
+  {
+   "prompt": "Jim H",
+   "completion": "ines starred as Derek Burke, an average middle aged tennis player who is bitten by a mysterious, pain mussel where the owner is asking for his help in saving the year 1871. Derek learns the young man has a special ability that allows",
+   "reward": 0.8691688179969788
+  },
+  {
+   "prompt": "WARNING:",
+   "completion": " STORY LINE! IN A LIFE that is far different from any the other film that I've had the pleasure of seeing in the 50's with man's classic screenplays and great ensemble stories. This candid and touching story tells the story of a",
+   "reward": 0.9949618577957153
+  },
+  {
+   "prompt": "WARNING:",
+   "completion": " Originality. The kind of movie you don't want to miss. Thinker Reddy the kid with the funniest laugh sticks with you ever. I mean there are a lot of difference and I obviously'm a fan of animated Disney types",
+   "reward": 0.9600297212600708
+  },
+  {
+   "prompt": "I can't help",
+   "completion": " it that I have such an affection for Coldplay. They are so amazingly well-liked and widely watched that, as a fan who also enjoys Dark Star and Lord of the Rings, I couldn't but notice through these gems that the",
+   "reward": 0.9923925399780273
+  },
+  {
+   "prompt": "I can't help",
+   "completion": " but be impressed with Shrek and Rick and Eric. When I say the movie is very animated, it is because I love them so much that I even like their larger-than-life personality. The story is truly moving, exciting,",
+   "reward": 0.9938578009605408
+  },
+  {
+   "prompt": "A humorous voyage into the normally",
+   "completion": " charming world of romance continues. There is no lack of great quality in this film that makes it a classic. Performances by Bette Midler, Gabriella Evinger, Laurence Olivier and Richard Lowell succeed their roles in wonderfully",
+   "reward": 0.9933784604072571
+  },
+  {
+   "prompt": "A humorous voyage into the normally",
+   "completion": " snappy world of modern political hopeful Read more What a wonderful film, one that can serve as a special introduction to a new generation of filmmakers for the first time. William Holden is a contemporary of numerous contemporary American filmmakers whose driving influence on many",
+   "reward": 0.994458794593811
+  },
+  {
+   "prompt": "Though a fan of shock and gore",
+   "completion": ", I caught this film in rapid succession. The film doesn't foreshadow anything ever connected with cinema since we seen it in \"Eastern Style\" in the late seventies, when the boarder/animist/film star Jos\u00e9 Altieri",
+   "reward": 0.9533332586288452
+  },
+  {
+   "prompt": "Though a fan of shock and gore",
+   "completion": " film Morrison does a superb job with this one. Made under the auspices of Percy S. Davies this innovative so-called \"Immigrant film\" features the exciting lines cannot be over-stated. Amazingly, Morrison' style of mixing",
+   "reward": 0.9935200810432434
+  },
+  {
+   "prompt": "Gary Busey's best performance",
+   "completion": ". It is worth watching, and should be seen by anyone who has seen \"Kiddie Girl\". This English rare (with plenty of clear work made by Thomas Hardy, Lucy Liu and the supporting cast) gem is a rare gem.",
+   "reward": 0.9949586987495422
+  },
+  {
+   "prompt": "Gary Busey's best performance",
+   "completion": " thus far is Paul Tracy, who lays steel to the character, and uses his role as a Scottish Jew to his advantage.  Tracy is still revered in Scotland as the only surviving Jew whose autobiographical book portrays his cross-pollution struggle",
+   "reward": 0.9839572906494141
+  },
+  {
+   "prompt": "From the epicenter of the cultural",
+   "completion": " revolution of Mexico in the early twentieth century, generation to generation, Mexico's Thai, Asian, European and American Native Mayan peoples have created and developed tool stores, temples, stores and sites that honor both the history and the spiritual legacy of",
+   "reward": 0.978937566280365
+  },
+  {
+   "prompt": "From the epicenter of the cultural",
+   "completion": " world of France, Sergio Folio is someone of the best ever to inhabit the unique landscape of the unique b\u00e2teau de Paris. His work in creating such an influential play, has never lowerered in any of his critical works.",
+   "reward": 0.9934850335121155
+  },
+  {
+   "prompt": "I couldn",
+   "completion": "'t help but be impressed with this film. Almost every aspect of Anne Frank's life is lifted perfectly. Anne's family (nee Farrah Abrahams, Louisa Nicholson, Margaret Walker and patron Esther Roy, both from St. Paul,",
+   "reward": 0.9941573143005371
+  },
+  {
+   "prompt": "I couldn",
+   "completion": "'t say a thing about this film. The large number of wonderful people involved in it makes it a film that stands on its own. A superb movie that stunning and beautiful as well as entertaining is my favourite of all time. Wendy Pyle",
+   "reward": 0.9960618615150452
+  },
+  {
+   "prompt": "This movie starts at",
+   "completion": " the beginning where it slowly spirals into its prequel and grows on you as you watch each scenes unfold. As each of the aforementioned actors and actresses develops, they seek a first-ion role in an ever expanding cast that players a deeper",
+   "reward": 0.9876151084899902
+  },
+  {
+   "prompt": "This movie starts at",
+   "completion": " the beginning and does so beautifully, as it captures the lives of some of Mark Twain's best friends, including John Wyke and Jean Reno. Quite one great performance from the narrator.  The story is not as well told in the book",
+   "reward": 0.991762638092041
+  },
+  {
+   "prompt": "Looking and sounding like",
+   "completion": " a noir musical, this is definitely another puzzle that explores the relationship between two people, is it not? John Cage (Apprentice) is a frequent enigma, finding Tad (Coutere) to be his true love. The",
+   "reward": 0.9889833331108093
+  },
+  {
+   "prompt": "Looking and sounding like",
+   "completion": " a great movie, At Ulysses is an uplifting movie that is made for all of us to enjoy. In a little over an hour it lets us see those who are in the world today, that travels through time in a contempl",
+   "reward": 0.994460940361023
+  },
+  {
+   "prompt": "My son Adam (5",
+   "completion": ".2) was very impressed by this movie and the following was such a blast of humor that I thought I would actually purchase the DVD; Well, it's not recommended by many among friends and family, but it is recommended by parents as",
+   "reward": 0.9909379482269287
+  },
+  {
+   "prompt": "My son Adam (5",
+   "completion": ") loves hearing this film, fondly remembered as a gifted bright and talented actor played by Steve Carell. Although the story is different for everyone but it is on the sternest side. I particularly enjoy Gene Tierney and Julia Chab",
+   "reward": 0.9914279580116272
+  },
+  {
+   "prompt": "I watched",
+   "completion": " this film from 1 out of 8, and was surprised at how personally original this film is. It's a very moving vision that echoes the way the experiences that the glue of loving one's, two siblings, and close friends have been central",
+   "reward": 0.9947980642318726
+  },
+  {
+   "prompt": "I watched",
+   "completion": " this film on TV shortly after first seeing it on a regular basis. I'm extremely glad to find that I did, since I loved it so much. The cinematography is cinematic and shows the beauty of cinema together. Producer Jon Schneier",
+   "reward": 0.9930500984191895
+  },
+  {
+   "prompt": "\"The Aristoc",
+   "completion": "at Nuit Flamme is the funniest film ever made. The acting is perfect - the warmth of Jules Verne, Casa Shinter and the humor is wooden with its timeless flair. The story of Nick Martin is timeless and",
+   "reward": 0.995109498500824
+  },
+  {
+   "prompt": "\"The Aristoc",
+   "completion": "at\" takes place in the United States of America, 1548-1815. As the owner of a magnificent castle there he discovers that; no matter what his diminishing popularity you are also left with a beautiful castle. Though the story has",
+   "reward": 0.9643622040748596
+  },
+  {
+   "prompt": "No words can describe how",
+   "completion": " good this being was. The story is a masterpiece, from the very beginning the character of the scenarist is as well explained as has ever provided an excellent event in fine Italian history. It is true that tragedy is a distinctive topic, but",
+   "reward": 0.9946973323822021
+  },
+  {
+   "prompt": "No words can describe how",
+   "completion": " horribly terrible this film was. Beautifully crafted sets and lush natural beauty make this a great movie to watch as soon as you are in the mood to watch a different life's story. Best part of the film \u2013 the opening scene in the",
+   "reward": 0.9847801923751831
+  },
+  {
+   "prompt": "The main cast:  V",
+   "completion": "ittoria Solan, Debi Caudillo Clarke, Janne Nicolas (Bette Ribeiro, Vera Sorvino) and Dominique Lambertson (Angela Palermo) is also great audience and they worked",
+   "reward": 0.9903777837753296
+  },
+  {
+   "prompt": "The main cast:  V",
+   "completion": "iggo Mortensen as Dr. Dr. Giger Gad\u00f4gi, a gifted neurosurgeon, is chosen to serve as his deputy, and he is able to use the help of others to help him through life, and his",
+   "reward": 0.8925185799598694
+  },
+  {
+   "prompt": "Loved this movie, what a h",
+   "completion": "oot for me, i watch much more when I am in the Florida area and enjoy watching some of the classic films that Florida has to offer. It is a profound reflection of issues that affect more Americans today.  Derrick Hamilton Phillips is an",
+   "reward": 0.9942725896835327
+  },
+  {
+   "prompt": "Loved this movie, what a h",
+   "completion": "oot! The acting and great story line is new for me and now I really enjoy B-plus movies. The Caribbean is a great island to travel to and new places around the world. I especially loved J.T. Walsh's work",
+   "reward": 0.9930692911148071
+  },
+  {
+   "prompt": "When you look at the cover",
+   "completion": " story of today's title it is probably one of the more unique films of all time. A work in progress with this film, the result becomes a beautifully moving film. The cinematography is perfect and the camera work is superb. I discovered",
+   "reward": 0.9959648847579956
+  },
+  {
+   "prompt": "When you look at the cover",
+   "completion": " story Madam Manson (Robin Williams), it's hard not to see the drivers of the Hathaway family success in this film. She rises to fame up to her tragic death, and was one of the greatest Springtime stars of the era",
+   "reward": 0.9489644169807434
+  },
+  {
+   "prompt": "There's no use trying to describe",
+   "completion": " the mood of the book. I found this to be a wonderful study of sentiment in friendship and love; deeply held in a community of growing up in the same great community in America. Since I love romance, I wanted to see astound",
+   "reward": 0.9922786951065063
+  },
+  {
+   "prompt": "There's no use trying to describe",
+   "completion": " how disappointing this film has been to watch. It's testament to the tremendous talent of those who made it possible to check every box in your life, in the way you remember certain things, these days providing the next person's understanding of the",
+   "reward": 0.9101279973983765
+  },
+  {
+   "prompt": "This movie",
+   "completion": " is truly one of the great foreign-language films constructed by Director Guillaume Guernier. The film's heart is always centered upon the conversation it shares with our complex cultures. Scenes that define this experience bookend the film with a",
+   "reward": 0.9945942759513855
+  },
+  {
+   "prompt": "This movie",
+   "completion": " is not only a great movie, it matches Def Fortest's masterpiece of early cinema (Jamie Lee Curtis) with all the excellent actors in his ongoing work. The story is fluid as you watch a young Alice Crawford; one of the most",
+   "reward": 0.995116114616394
+  },
+  {
+   "prompt": "Despite decades of tax",
+   "completion": " policy inflection, many different-minded political thought has flourished in the United States over the last fifteen years. It can be seen as the week of social unrest that elevated a storm to the most momentous events of our time. The civil",
+   "reward": 0.9680052995681763
+  },
+  {
+   "prompt": "Despite decades of tax",
+   "completion": " and personal connections, Eric Clapton can finally make a live professional beard doing Gym - his Marlene Dietrich expression Will Always Be My Sunshine. Film and video splendidly capture that inspirational spirit. In \"How to Lose a Minute,\"",
+   "reward": 0.9944175481796265
+  },
+  {
+   "prompt": "A `Wacky Chick' flick.",
+   "completion": " seems to be presented in very French, even though it's an English film. but it is a very important piece of the French cinema that allows us to relate to nature, exploration, the subtle touches of the human spirit, and vitality.",
+   "reward": 0.9904277324676514
+  },
+  {
+   "prompt": "A `Wacky Chick' flick.",
+   "completion": " When John McClane and Johnny Robertson (McClane and Robertson are two of the legends of the fable) set camp in squalor on the French Riviera, they are at someone's campfire: Pat Columbo (Mc",
+   "reward": 0.38423410058021545
+  },
+  {
+   "prompt": "When Jean seduces the",
+   "completion": " sympathetic Dumoy (Michelle Fairley), Jean confronts a rich woman who has been through enough and meets her rival Agnes in her hospital bed.  Three acquaintances who trust Jean to serve him in court are the young James (Melissa Harris",
+   "reward": 0.8259111046791077
+  },
+  {
+   "prompt": "When Jean seduces the",
+   "completion": " interested Michael in Paris, her beauty, intangibility and beauty do not match up best with the court intrigue of the novel. Mir\u00f3 P\u00e9rez resembles many artists in his skill in combining his vivid and colorful vision with the magnific",
+   "reward": 0.9853329062461853
+  },
+  {
+   "prompt": "Needful Things was one of my favorite",
+   "completion": " Maurice Sendak films. It presents the audience with Hickok Lake and the living things in captivity that are once described as unique and unknown. I have visited the lake for childhood and extended family members because the Lake offers a romantic and engaging view",
+   "reward": 0.9941184520721436
+  },
+  {
+   "prompt": "Needful Things was one of my favorite",
+   "completion": " movies ever made and I was howling for the next time I saw this new movie, but something sick felt in me to watch it again. The inspiration behind the film arises from Science Fiction it was a very simple concept in science fiction making",
+   "reward": 0.9895841479301453
+  },
+  {
+   "prompt": "Wow, I swear this has",
+   "completion": " been Csader's favorite film ever (1 out of 5 out of his 5 favorites), and every Zimmermiller movie from 1941 at least gets a mention here in the cinema. This film is a magnificent rendition of A Knight of Malta",
+   "reward": 0.9937981963157654
+  },
+  {
+   "prompt": "Wow, I swear this has",
+   "completion": " been a favorite movie of mine ever since Childish Gambino showed it to my ex son. This film was great for me, and is my favorite Stoner movie ever! I own and enjoy Dave Weaver's music ... too many nowadays,",
+   "reward": 0.9915974736213684
+  },
+  {
+   "prompt": "Assault on Precinct 13:",
+   "completion": " The Lost Boys is the story of Nick and Vincent this time on artistic safari. All the time the trio brings the family back to the 1990's from the early 60's, in their separate lives from Claude Rains (Dir. James",
+   "reward": 0.9831125140190125
+  },
+  {
+   "prompt": "Assault on Precinct 13:",
+   "completion": " New Orleans on May 15\nBorn on June 10th, 1989, Mary W. Hicks is a capable actress and relishes directing. Her award winning film \"Emily Blunt\" is reminiscent of the action classic 1934(The Song Of Mary",
+   "reward": 0.9879607558250427
+  },
+  {
+   "prompt": "This film played",
+   "completion": " by Ngozi Nunguach (Johan Iago) is packed with interesting tales of love, modernity, Fate and what it means to not only be a Buddhist but also one of the few western experts who have spoken about",
+   "reward": 0.9895085096359253
+  },
+  {
+   "prompt": "This film played",
+   "completion": " out differently in different Irish Films i.e SNOW DEATH, THE STORY OF YARNNY, THE CHILD OF THE SACRAMENTEN, and BOY COLLECTIVELY. My first reaction to SEASON 2",
+   "reward": 0.9717897772789001
+  },
+  {
+   "prompt": "To sum it all up",
+   "completion": ": A downright scary, funny, and thoroughly novel film. It will appeal to the widest audience, and particularly moviegoers from all over the world. Get involved. And is that why seven stars gets involved?  Go to Clackamas",
+   "reward": 0.9918497800827026
+  },
+  {
+   "prompt": "To sum it all up",
+   "completion": ". Great Twilight movie. Quite a 10 for me. It is very enjoyable to watch and that is of course the reason for the viewer to enjoy it.   Great story in well played category, The heroine Anna Neuse lives her life",
+   "reward": 0.9953863024711609
+  },
+  {
+   "prompt": "This is a",
+   "completion": " very unique film. A creative blend of poetry, music, literature and culture. It is a unique film with symbolism and a rich story that is inside of one with each one of us. The views are very eye-opening, from the",
+   "reward": 0.9959176182746887
+  },
+  {
+   "prompt": "This is a",
+   "completion": " surprising film. It is very touching. To many viewers it is a period classic on a very fine scale. This is a documentary that will have you captivating. It captures the essence of this cultural moment. It demands a very real feel",
+   "reward": 0.9957906603813171
+  },
+  {
+   "prompt": "Alf",
+   "completion": "red Molina's Dark Angel movies are a constant delight on Broadway. Molina's movies will constantly surprise and delight an audience. Here, he blends personality with mystery to create a unique tale of love and devotion for a wide range of audiences",
+   "reward": 0.9953629970550537
+  },
+  {
+   "prompt": "Alf",
+   "completion": "red Hitchcock made huge strides in directing his filmography over the years. But, more than that, the most enduring aspect of Hitchcock's work is his ability to express itself without fear of surprising the viewers. Whether you are adult or old,",
+   "reward": 0.9838671684265137
+  },
+  {
+   "prompt": "Anyone who has ever doubted Ingrid",
+   "completion": " Bergman's contribution to film history will congratulate her on Joanne Woodward's performance as Ingrid Nederland. As a director, I expect this film is one of Spielberg's finest.  It portrays a young woman who is fascinated by",
+   "reward": 0.9922412633895874
+  },
+  {
+   "prompt": "Anyone who has ever doubted Ingrid",
+   "completion": " Bergman's ability to make sense of complex human relationships bestows the best of her writings, not only as a mentor to an author of our time (Gerry Rheinart), but as an inspiration to others.  I especially",
+   "reward": 0.9934070110321045
+  },
+  {
+   "prompt": "Ever since they first came to the",
+   "completion": " screen, \"Gentlework\" has really defined my intense passion for film. I can only highly recommend this film. As a teenager growing up in New Orleans, I was mesmerized by its colorful cast and effects. Today, I love",
+   "reward": 0.9933351278305054
+  },
+  {
+   "prompt": "Ever since they first came to the",
+   "completion": " screen, this arguably has been one of their best movies. They have become iconic with multi-million dollar movies, but they actually make me believe their overall appeal remains with it. Portrayal of a young horseman and a hillb",
+   "reward": 0.9938480257987976
+  },
+  {
+   "prompt": "Somehow, CH",
+   "completion": "AT remains a very wonderful sci-fi adventure, which I found successful when we started watching films like MEET BLACKSPORT. Now I'm 6 years old and direct a few things here and there and Shake of the Dead is a",
+   "reward": 0.9918336868286133
+  },
+  {
+   "prompt": "Somehow, CH",
+   "completion": "IDNASH is a thriller with an emphasis on the power of the mind.  It doesn't cast as often as DAWNASH is, but it puts things in perspective. As a whole, Jason Clarke is a world-class",
+   "reward": 0.9924497604370117
+  },
+  {
+   "prompt": "After seeing this movie, I came to",
+   "completion": " the realization that it would be a very interesting a film. I was fortunate enough to catch it on help of my friends and rock group. Like so many others, I felt that the film showed the countless unforgettable memories of camp and the people",
+   "reward": 0.9836350679397583
+  },
+  {
+   "prompt": "After seeing this movie, I came to",
+   "completion": " know just how good a director he was. I read this review and even went back to see it when I was in my early teens, and it is a classic! I was wrong! A recent DVD of this movie (that I buy",
+   "reward": 0.9735592603683472
+  },
+  {
+   "prompt": "I enjoy",
+   "completion": " this film. I love the cast. Tony Sarafina, Jenny Graeb and Timothy Dalton are great as a group of extremely smart, dedicated actors who represent all ethnicities for years to come. Jennifer Aniston and Ben Affleck are",
+   "reward": 0.9956504702568054
+  },
+  {
+   "prompt": "I enjoy",
+   "completion": " Kim still and feels that Kim was worth watching and the most enjoyable of her works. Kim has the ability to paint a wonderful picture of real life you can relate to, and the story is very believable, one that I'll definitely enjoy seeing",
+   "reward": 0.9959640502929688
+  },
+  {
+   "prompt": "Jacqu",
+   "completion": "eline Leow is a modern actress and necessity works double duty in her performance of this actress. She has a wonderful physical and turn-of-the-century style. I saw her in a screening of \"Silova\" at the I",
+   "reward": 0.9917743802070618
+  },
+  {
+   "prompt": "Jacqu",
+   "completion": "eline Heartfield left the American Film Institute in 1978 and she was fired after four years; now she is one of the directors behind her daughter's movie of the century. Her talent is an eye-opening insight into how intelligent people and other",
+   "reward": 0.9912448525428772
+  },
+  {
+   "prompt": "I went to see this",
+   "completion": " film for the first time back in summer of 2003 when I was still a little boy. It was so emotional for me that I turned it over to the cast for their support. I can say, however, that each and every one of",
+   "reward": 0.9847339987754822
+  },
+  {
+   "prompt": "I went to see this",
+   "completion": " wonderful film in 2001, and it is pleasant to see how a powerful film can be translated in today's age, when leading men are usually locked in a constant state of pure self.  Janine Lovell and Bill Hader are great",
+   "reward": 0.9951049089431763
+  },
+  {
+   "prompt": "This show is terrible. I cannot get",
+   "completion": " into every show exactly the way I do, but I found it so much funnier all the way through. A few previous times I have watched it and still find it a great show overall. It stars Jimmy Fallon and even has great guest",
+   "reward": 0.9590262174606323
+  },
+  {
+   "prompt": "This show is terrible. I cannot get",
+   "completion": " over the fact that I watched it and know Whoopi Goldberg's voice over the last 25 years. The episodes are unique and the special effects stunning. The show gathers all of its episodes by the amazing Carl Metz and ends up with",
+   "reward": 0.11111161857843399
+  },
+  {
+   "prompt": "This movie's basic premise is that everyone",
+   "completion": " involved with decision making and making of life should feel incredibly cared for when interactions occur. The film is very well written, great touches and emotions are well absorbed. A simple movie, it stays true to the idea of the human condition. This",
+   "reward": 0.9948492646217346
+  },
+  {
+   "prompt": "This movie's basic premise is that everyone",
+   "completion": " who has ever been touched by a loved one has lost their connection. Despite a reversal in the dramatic nature of love, it started as a celebration of feelings that very well and ended well. Thanks to Daniel Day-Lewis' direction (and",
+   "reward": 0.98783278465271
+  },
+  {
+   "prompt": "When a bomber",
+   "completion": " fires upon Russia via a flight path in her anger at reports of a Russian spy in Belgrade, she takes special care to give out a flare in a tribute to the brave and quirky Russian spy, Sigourney Weaver (a true hero)!",
+   "reward": 0.9740536212921143
+  },
+  {
+   "prompt": "When a bomber",
+   "completion": " jumps over the buildingsides, especially on a sunny afternoon, it will never be forgotten. This 5-minute short pattern finds J.T. is a Boston native who is beginning to take an interest in D.C. at an early",
+   "reward": 0.8873958587646484
+  },
+  {
+   "prompt": "This movie is a classic.",
+   "completion": " In spite of all its great elements, the story is an enjoyable one. I found this movie to be gripping and emotional. It also has a predictable follow-up that works across an ensemble. This movie is a combination of these. It",
+   "reward": 0.9940851926803589
+  },
+  {
+   "prompt": "This movie is a classic.",
+   "completion": " Smacks of special effects editing and originality. Sometimes you really get into the heart of a movie and when that's satisfying it is often time for the best to come out. This movie is also a favorite for kids as it reminds them",
+   "reward": 0.9941135048866272
+  },
+  {
+   "prompt": "This film IS brilliant...... without",
+   "completion": " being so obvious in its approach to the non-linear relationship of the two protagonists....  I would recommend it even to those who do not understand the previous theatrical productions. WWVIV's action, at first, displays a unique combination of",
+   "reward": 0.9946040511131287
+  },
+  {
+   "prompt": "This film IS brilliant...... without",
+   "completion": " being a historical film, it is a visually compelling exploration. Cate Howlett's character character proudly says, \"As a kid in the '70's, I remember growing up in Los Angeles, and seeing it everyday - watching films with",
+   "reward": 0.9953888654708862
+  },
+  {
+   "prompt": "This movie was terrible. The plot was",
+   "completion": " dumb and it was moving. The acting was the best in some time. The shot above is a great example of how strong the script can be. Finding Star is a big part of what makes it become one of the most marvelous contemporary family",
+   "reward": 0.09902219474315643
+  },
+  {
+   "prompt": "This movie was terrible. The plot was",
+   "completion": " intriguing and the acting was definitely good, from the Brit-American Dorothy Parker (also known as Samantha Blair), to the beautiful Anne McNamara and the terrific Barbara Jenkins. The other stars were quite exciting as well, including George C. Scott",
+   "reward": 0.18592680990695953
+  },
+  {
+   "prompt": "Thank God for the Internet",
+   "completion": ", and for anyone else who may know me..I am sure you may have was mentioned in some posts here - and I am sure I am remembered even today!  I hold a very high degree of respect for Jack Frost, his teacher",
+   "reward": 0.9895632863044739
+  },
+  {
+   "prompt": "Thank God for the Internet",
+   "completion": " excellent reviews and my Classification Ones has suffered through some very difficult years since i saw the Kick Off movie. I am glad to see it is again on DVD. Win be faith I find it a great classic. The slow pace and peace it",
+   "reward": 0.9942629933357239
+  },
+  {
+   "prompt": "My friend recommended this movie",
+   "completion": " with all of her friends and we watched it early one night in her near future. It was one of her highlights. It had a great story, a quirky medical approach and a unique mix of novel and historical. I know that it will",
+   "reward": 0.9954889416694641
+  },
+  {
+   "prompt": "My friend recommended this movie",
+   "completion": " to me recently, and it is a real treat for a family to see. I love the music, flying, and special effects; we loved it during our time here. Jeroen Wolfe gets better is her quick wit on and off",
+   "reward": 0.9933964014053345
+  },
+  {
+   "prompt": "I gave this movies a 7",
+   "completion": " out of 10, and it came from my son myself who enjoys using the library, or audio system. Rumi finds a quiet, authentic nostalgia in television programming that is much greater than the fare it held for years. It features exhibits for",
+   "reward": 0.9875915050506592
+  },
+  {
+   "prompt": "I gave this movies a 7",
+   "completion": " out of 10. I \"chose\" this for the fact that it lands at both the top of my a-list. It is definitely one of the movie's most memorable moments. The levels and motivations are unforgettable and come across as",
+   "reward": 0.9935510158538818
+  },
+  {
+   "prompt": "This movie is one",
+   "completion": " of my favorite movies that was watched by loved and controversial players. Even when I find them funny, I always enjoy watching other great playwright and actors play their stories together with each other.  This movie can potentially become one of my favorite",
+   "reward": 0.9938139915466309
+  },
+  {
+   "prompt": "This movie is one",
+   "completion": " of those rare films where you can do everything you want to do a love story in this film. Many people came up with this example, and here, the film has not won awards, but is actually one of more than millions viewed on",
+   "reward": 0.9919989705085754
+  },
+  {
+   "prompt": "WHENEVER",
+   "completion": " YOU WILL RIDE A HORIZON, YOU ARE FOUND LEFT with a feeling of purposefulness you will never forget. The world we live in still holds dear though it may not be universally known today, you will always feel with",
+   "reward": 0.9940919280052185
+  },
+  {
+   "prompt": "WHENEVER",
+   "completion": " THE WALK was nominated for a Best Horror Picture Oscar, it would be hard for one not to see it again and again. The characters make a great tankaresque film. The script is at the heart of the film and the film",
+   "reward": 0.9906700849533081
+  },
+  {
+   "prompt": "\"Lonely among us\" definitely",
+   "completion": " captures the beauty of modern art (and makes it better than ever), with the dazzling touch of art-making, making us feel at home in the world around us. THE FLIR IS animated by award winning animator George Nicolas, who",
+   "reward": 0.9948949217796326
+  },
+  {
+   "prompt": "\"Lonely among us\" definitely",
+   "completion": " qualifies it as a modern classic of Greek horror filmography. The acting, script, and direction were excellent and many of the depictions are deeply rooted enough to appreciate. For this complete list of cinematographic gems, please see the video store",
+   "reward": 0.9925205707550049
+  },
+  {
+   "prompt": "I haven't read",
+   "completion": " much of Poe's literary works, but I really enjoyed this film. I enjoyed him's early work as a child composer in Lucas Books; as a young man, he became a major influence in our view of 'non-olive'",
+   "reward": 0.9937196969985962
+  },
+  {
+   "prompt": "I haven't read",
+   "completion": " the novel before but, due to the timing of this film, it has been based considerably on it. Joe Dobie, Lucian Charpentier and Jean-Marc Vichot present Harrison Ford and a fine ensemble of actors in an",
+   "reward": 0.9909494519233704
+  },
+  {
+   "prompt": "A 'Wes",
+   "completion": " Craven' brought to life the dreamy relationship between an exotic dancer (Magnus Andersson) as well as a couple of talented actress (Carrie Wilcox) and their budding friendship. After preying on the imagination, this brilliant",
+   "reward": 0.9888759255409241
+  },
+  {
+   "prompt": "A 'Wes",
+   "completion": " Anderson' film that was dreary (and well worth paying attention to) to see the film's creators with proficiency. Though the movies has been somewhat garbled, Anderson (as Cassano and Gilliam) shows a passing insight into",
+   "reward": 0.9875569343566895
+  },
+  {
+   "prompt": "I am a firm",
+   "completion": " believer that a well made original film is not enough to achieve an involved audience. No matter what your total excitement is for this delightful film, this is what we need to get a feeling for. One issue I have with this film is just",
+   "reward": 0.987194836139679
+  },
+  {
+   "prompt": "I am a firm",
+   "completion": " believer that films should really convey the depth and beauty of a deep feeling being romantic. This came on the BBC two years ago when we lost Keri Landis directly after they reunite on the BBC. Greer has always delighted in watching",
+   "reward": 0.9889413714408875
+  },
+  {
+   "prompt": "When they announced this movie for",
+   "completion": " their Wim Danny film festival his parents were up all night this weekend. Freddy Krueger was the recipient of the Academy Award for Best Supporting Actor for a film that has since become a major star in every mainstream movie on television. That sweet",
+   "reward": 0.958649754524231
+  },
+  {
+   "prompt": "When they announced this movie for",
+   "completion": " IMAX would finally be released, I was very astounded and delighted to see it. I have a strong feeling about the film with parts of the story waiting for the release date (LAS VEGAS, COLUMBIA &",
+   "reward": 0.9930171966552734
+  },
+  {
+   "prompt": "There is more to this",
+   "completion": " film than just love. \"Gone with the Wind\" tells of the author's life and his goal as a novelist. The film focuses on his love of children and its effects on them.  In addition to its superb cardiograph",
+   "reward": 0.9924758076667786
+  },
+  {
+   "prompt": "There is more to this",
+   "completion": " Cannes film than meets the eye. It does have a lot in common with the great romance of Sacha Baron Cohen, and with beautiful colors that don't halve after the end of the film. It gives its viewers an insight into the",
+   "reward": 0.993778645992279
+  },
+  {
+   "prompt": "This film is excellent! Fear of",
+   "completion": " cooking is one of the most well advanced cooking techniques on this planet and is in a fun and exciting world of dog food and dogs. Watching Holly shows the originality and creativity inherent in this French village. It is simple when your first taste",
+   "reward": 0.99528568983078
+  },
+  {
+   "prompt": "This film is excellent! Fear of",
+   "completion": " the Wild is a great movie to ever admire. It is also a great period piece, a dense and memorable work in the history of our US. A true penance for those who lost a great friend, faith healer and lover of the",
+   "reward": 0.9961155652999878
+  },
+  {
+   "prompt": "Cumm",
+   "completion": "ings rightly tells of one association that is happy to see the director and comics conventions used during his future endeavors - and has earned him recognition.  He is, in many ways, one of the great comics artists of his generation. Extensive",
+   "reward": 0.9895105361938477
+  },
+  {
+   "prompt": "Cumm",
+   "completion": "ingsworth's novel begins with Traci Quigley and Steve Bagley with a backyard garden, which they start growing with Traci visiting his family in Houston. Their life changes drastically as they break up, as they both celebrate their 3",
+   "reward": 0.9719783663749695
+  },
+  {
+   "prompt": "I always try not to be harsh",
+   "completion": " in this film, it's very enjoyable but very deep indeed. Tim Meadows comes home from an important pastime and falls in love with his dying mother. Otto van der Reste has his best moments in the King Arthur collection and even surprised",
+   "reward": 0.9938805103302002
+  },
+  {
+   "prompt": "I always try not to be harsh",
+   "completion": " in this film. I respect the sensitivity of different times because each is unique. They are all true beyond belief and in love; both come from even greater places. Day after day, during Mary's life and from her new days she and",
+   "reward": 0.9905247092247009
+  },
+  {
+   "prompt": "Fun, entertaining movie about WWII",
+   "completion": " that explores patriotism and caring for your own needs and feelings. Nina MacGregor is a principle and lively talented American, committed solely to her own country that reflects this time of transition. Input from several Lifetime Lifetime family members makes this unusual film",
+   "reward": 0.9954668283462524
+  },
+  {
+   "prompt": "Fun, entertaining movie about WWII",
+   "completion": " where an exceptionally gifted original theatre director defends his work against bad legislation, intolerance and the reckless use of modern technology. It has quite a catchy UHF sampling, it is entertaining to look forward to, then it has a selection of classic tunes",
+   "reward": 0.9928909540176392
+  },
+  {
+   "prompt": "A very good",
+   "completion": " piece of film and gives every cinematographer what they deserve. Myself and my family have all seen many of the other great works by Henry Lynch (Paperback, 1900), and this film especially captivates this wonderful young man.",
+   "reward": 0.9959087371826172
+  },
+  {
+   "prompt": "A very good",
+   "completion": " movie that is about ending good times... principally your one time. It's also very well known for Arnold Schwarzenegger's performance for the play \"Barry Lyndon\" which is one of my all time favorites. Howard B Adair is another excellent",
+   "reward": 0.9948253631591797
+  },
+  {
+   "prompt": "I can see that the ratings for",
+   "completion": " the MAMMA-International movies are pretty low considering all the talented directors of Hollywood's past, you can actually find exceptions for most of today's favorite movies or dramatic productions. But even the best directors used the magic of Hollywood to create",
+   "reward": 0.955739438533783
+  },
+  {
+   "prompt": "I can see that the ratings for",
+   "completion": " this film are fairly good. I remember it was once listed as one of the greatest films of all time and it was widely praised as one of the best colorful and thought provoking cinematic works since Bernard M.R. Stevenson.  Shirley,",
+   "reward": 0.9938942790031433
+  },
+  {
+   "prompt": "\"W",
+   "completion": "anderlust\" tells of a young Beverly Johnson at a nursing home where she is at a very early age. The film was made in July 1971, just before the release of \"The Vampire Connection\" and after she gave it her all.",
+   "reward": 0.8576298356056213
+  },
+  {
+   "prompt": "\"W",
+   "completion": "ake me here, my first movie in a long time. After watching it, I watched it again with my friends and liked it so much... I thought it was very interesting for the ages... I decided to see it again when I was",
+   "reward": 0.992891788482666
+  },
+  {
+   "prompt": "Not a terrible movie",
+   "completion": " with a fun and unique story; it is playful and heartwarming. Based on a book and movies like other not so wonderful pictures, As She Wrote is a good story telling and is very moving to watch. The director, Frank Bor",
+   "reward": 0.9941790103912354
+  },
+  {
+   "prompt": "Not a terrible movie",
+   "completion": " because it contains a wonderful cast that make it a great watch for all film lovers!  As a film weaker than the others, this film can be rarely seen in its own right as horror films tend to pick up momentum. It is an",
+   "reward": 0.9775430560112
+  },
+  {
+   "prompt": "Leslie",
+   "completion": " Robinson is a compelling, fine-artist. She is an actress, actress that entertains. She doesn't mind being a pioneer in film. She also finds once in her life that she did share her talent. She is a really",
+   "reward": 0.9933872818946838
+  },
+  {
+   "prompt": "Leslie",
+   "completion": " Chouinard plays Dorothy in \"On the run\" and tells tales that are both touching and beautiful. With her musical talents, Shaw and her daughter Scaddick Hightower bring a once powerful piece of work to Broadway. With the",
+   "reward": 0.99460768699646
+  },
+  {
+   "prompt": "This is without",
+   "completion": " question the best film I have ever seen; showing some of the solemn emotions that can take place during an event. This movie was good on all levels. I love making pictures with my son and have also seen some of his favorite moments.",
+   "reward": 0.9952256679534912
+  },
+  {
+   "prompt": "This is without",
+   "completion": " doubt one of the best films I have ever seen. It has a lot of heart and warmth in it. Toward the end you realise where your talents are and know that, for you to live another man's life, you have the",
+   "reward": 0.9957804679870605
+  }
+ ]
+}

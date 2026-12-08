@@ -1,0 +1,21 @@
+# Large model checkpoint directories (~500 MB each)
+outputs/sft/
+outputs/dpo_beta0.1/
+outputs/trl_check/
+
+# Preference pairs (1.3 MB, can be regenerated)
+outputs/pairs.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Word temp files and report docs
+~$*
+*.docx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+logs/
